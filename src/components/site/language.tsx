@@ -1,5 +1,4 @@
 import { createContext, useContext, useEffect, useState, type ReactNode } from "react";
-import { ChevronDown } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {
   DropdownMenu,
@@ -73,16 +72,15 @@ export function LanguageSelector() {
     <DropdownMenu>
       <DropdownMenuTrigger asChild>
         <Button
-          variant="outline"
-          className="h-11 shrink-0 gap-1.5 bg-background/90 px-2.5"
+          variant="ghost"
+          size="icon"
+          className="size-11 shrink-0 rounded-sm"
           aria-label={`${t("Alterar idioma")}: ${selected.name}`}
           title={t("Alterar idioma")}
         >
-          <span aria-hidden="true" className="text-xl leading-none">
+          <span aria-hidden="true" className="text-3xl leading-none">
             {selected.flag}
           </span>
-          <span className="text-xs uppercase">{selected.code}</span>
-          <ChevronDown className="size-3" aria-hidden="true" />
         </Button>
       </DropdownMenuTrigger>
       <DropdownMenuContent align="end" className="min-w-44">
