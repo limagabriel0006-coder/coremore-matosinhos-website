@@ -1,3 +1,4 @@
+import { LanguageProvider, useLanguage } from "@/components/site/language";
 import { createFileRoute } from "@tanstack/react-router";
 import { useRef, useState } from "react";
 import {
@@ -310,8 +311,9 @@ const TEAM = [
 ];
 
 function Stars({ className }: { className?: string }) {
+  const { t } = useLanguage();
   return (
-    <div className={className} aria-label="Classificação 5 estrelas">
+    <div className={className} aria-label={t("Classificação 5 estrelas")}>
       <div className="flex gap-1 text-sage-deep">
         {Array.from({ length: 5 }).map((_, i) => (
           <Star key={i} className="size-4 fill-current" />
@@ -322,6 +324,14 @@ function Stars({ className }: { className?: string }) {
 }
 
 function Home() {
+  return (
+    <LanguageProvider>
+      <HomeContent />
+    </LanguageProvider>
+  );
+}
+
+function HomeContent() {
   return (
     <div className="min-h-screen bg-background">
       <Header />
@@ -344,46 +354,49 @@ function Home() {
 }
 
 function Hero() {
+  const { t } = useLanguage();
   return (
     <section id="inicio" className="relative min-h-[92vh] w-full pt-28 pb-16">
       <img
         src={galleryReformersVista.url}
-        alt="Sala do Core&More Pilates Studio, com Reformers, chão em madeira clara e planta"
+        alt={t("Sala do Core&More Pilates Studio, com Reformers, chão em madeira clara e planta")}
         className="absolute inset-0 h-full w-full object-cover"
       />
       <div className="absolute inset-0 bg-background/15" aria-hidden="true" />
       <div className="relative mx-auto flex min-h-[calc(92vh-11rem)] w-full max-w-6xl flex-col justify-center px-5 sm:px-8">
         <Reveal>
           <div className="max-w-2xl bg-background/85 p-8 backdrop-blur-sm sm:p-12">
-            <p className="eyebrow">Pilates studio em Matosinhos</p>
+            <p className="eyebrow">{t("Pilates studio em Matosinhos")}</p>
             <h1 className="mt-6 text-3xl leading-[1.2] sm:text-4xl md:text-5xl">
-              “Change happens through movement
+              {" " + t("“Change happens through movement") + " "}
               <br />
-              and movement heals”
+              {" " + t("and movement heals”") + " "}
               <span className="mt-3 block text-lg font-light not-italic text-foreground/70 sm:text-xl">
-                Joseph Pilates
+                {" " + t("Joseph Pilates") + " "}
               </span>
             </h1>
             <p className="mt-6 text-lg font-light italic text-foreground/80">
-              Fortalecer a partir do core.
+              {" " + t("Fortalecer a partir do core.") + " "}
             </p>
             <p className="mt-6 max-w-lg text-base leading-relaxed text-muted-foreground">
-              Um estúdio intimista de Pilates clássico em Matosinhos, com turmas
-              reduzidas, equipamento profissional e acompanhamento próximo em cada
-              movimento.
+              {" " +
+                t(
+                  "Um estúdio intimista de Pilates clássico em Matosinhos, com turmas reduzidas, equipamento profissional e acompanhamento próximo em cada movimento.",
+                ) +
+                " "}
             </p>
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
               <a
                 href="#contactos"
                 className="rounded-sm bg-primary px-8 py-4 text-center text-xs tracking-[0.18em] uppercase text-primary-foreground transition-opacity hover:opacity-90"
               >
-                Marcar Primeira Aula
+                {" " + t("Marcar Primeira Aula") + " "}
               </a>
               <a
                 href="#estudio"
                 className="rounded-sm border border-foreground/25 px-8 py-4 text-center text-xs tracking-[0.18em] uppercase text-foreground transition-colors hover:bg-accent"
               >
-                Conhecer o Estúdio
+                {" " + t("Conhecer o Estúdio") + " "}
               </a>
             </div>
           </div>
@@ -394,30 +407,36 @@ function Hero() {
 }
 
 function About() {
+  const { t } = useLanguage();
   return (
     <Section id="sobre">
       <div className="grid items-center gap-12 md:grid-cols-2">
         <Reveal>
-          <p className="eyebrow">Sobre nós</p>
+          <p className="eyebrow">{t("Sobre nós")}</p>
           <h2 className="mt-4 text-3xl leading-[1.15] sm:text-4xl md:text-[2.75rem]">
-            Qualidade em cada gesto.
+            {" " + t("Qualidade em cada gesto.") + " "}
           </h2>
           <div className="mt-6 space-y-5 text-base leading-relaxed text-muted-foreground">
             <p>
-              O Core&amp;More nasceu do desejo de criar um espaço onde o Pilates é
-              praticado como foi pensado: com método, precisão e presença. Trabalhamos
-              com o método Pilates nos equipamentos criados pelo autor deste método de
-              treino, Joseph Pilates, com uma abordagem que respeita o corpo de cada
-              aluno e a sua história.
+              {" " +
+                t(
+                  "O Core&More nasceu do desejo de criar um espaço onde o Pilates é praticado como foi pensado: com método, precisão e presença. Trabalhamos com o método Pilates nos equipamentos criados pelo autor deste método de treino, Joseph Pilates, com uma abordagem que respeita o corpo de cada aluno e a sua história.",
+                ) +
+                " "}
             </p>
             <p>
-              Abrimos portas a 3 de novembro de 2025, com um estúdio novo, acolhedor e
-              cuidado ao detalhe, pensado para receber poucas pessoas de cada vez. Aqui
-              não há multidões nem ruído, há tempo para corrigir, explicar e progredir.
+              {" " +
+                t(
+                  "Abrimos portas a 3 de novembro de 2025, com um estúdio novo, acolhedor e cuidado ao detalhe, pensado para receber poucas pessoas de cada vez. Aqui não há multidões nem ruído, há tempo para corrigir, explicar e progredir.",
+                ) +
+                " "}
             </p>
             <p>
-              Acreditamos que a consistência vale mais do que a intensidade e que uma
-              boa aula se mede pela forma como o corpo se sente nos dias seguintes.
+              {" " +
+                t(
+                  "Acreditamos que a consistência vale mais do que a intensidade e que uma boa aula se mede pela forma como o corpo se sente nos dias seguintes.",
+                ) +
+                " "}
             </p>
           </div>
           <ul className="mt-8 space-y-3 text-sm text-foreground">
@@ -429,7 +448,7 @@ function About() {
             ].map((item) => (
               <li key={item} className="flex items-start gap-3">
                 <Check className="mt-0.5 size-4 shrink-0 text-sage-deep" />
-                {item}
+                {t(item)}
               </li>
             ))}
           </ul>
@@ -437,7 +456,7 @@ function About() {
         <Reveal delay={120} className="grid gap-4">
           <img
             src={galleryVistaGeral.url}
-            alt="Vista geral do estúdio Core&More, com Reformers e luz natural"
+            alt={t("Vista geral do estúdio Core&More, com Reformers e luz natural")}
             className="aspect-[4/5] w-full rounded-sm object-cover"
           />
         </Reveal>
@@ -447,31 +466,34 @@ function About() {
 }
 
 function Classes() {
+  const { t } = useLanguage();
   return (
     <Section id="aulas" className="bg-cream">
       <Reveal>
         <SectionHeading
-          eyebrow="Aulas e serviços"
-          title="Encontra o formato certo para ti"
-          intro="Todas as aulas são acompanhadas de perto, com correção constante e progressão adaptada ao teu nível."
+          eyebrow={t("Aulas e serviços")}
+          title={t("Encontra o formato certo para ti")}
+          intro={t(
+            "Todas as aulas são acompanhadas de perto, com correção constante e progressão adaptada ao teu nível.",
+          )}
         />
       </Reveal>
       <div className="mt-14 grid gap-6 sm:grid-cols-2">
         {CLASSES.map((item, index) => (
           <Reveal key={item.name} delay={index * 90}>
             <article className="flex h-full flex-col border border-border bg-card p-8">
-              <h3 className="text-2xl leading-snug">{item.name}</h3>
+              <h3 className="text-2xl leading-snug">{t(item.name)}</h3>
               <p className="mt-4 flex-1 text-sm leading-relaxed text-muted-foreground">
-                {item.text}
+                {t(item.text)}
               </p>
               <dl className="mt-7 flex flex-wrap gap-x-8 gap-y-2 border-t border-border pt-5 text-xs tracking-[0.14em] uppercase text-muted-foreground">
                 <div>
-                  <dt className="sr-only">Nível</dt>
-                  <dd>{item.level}</dd>
+                  <dt className="sr-only">{t("Nível")}</dt>
+                  <dd>{t(item.level)}</dd>
                 </div>
                 <div>
-                  <dt className="sr-only">Duração</dt>
-                  <dd>{item.duration}</dd>
+                  <dt className="sr-only">{t("Duração")}</dt>
+                  <dd>{t(item.duration)}</dd>
                 </div>
               </dl>
             </article>
@@ -481,16 +503,34 @@ function Classes() {
       <Reveal delay={120}>
         <div className="mx-auto mt-12 max-w-3xl space-y-4 border border-border bg-card p-8 text-sm leading-relaxed text-muted-foreground">
           <p>
-            <strong className="text-foreground">Aulas em aparelhos:</strong> individuais, em dupla ou em pequenos grupos (máx. 3 pessoas). Duração: 50 minutos.
+            <strong className="text-foreground">{t("Aulas em aparelhos:")}</strong>
+            {" " +
+              t(
+                "individuais, em dupla ou em pequenos grupos (máx. 3 pessoas). Duração: 50 minutos.",
+              ) +
+              " "}
           </p>
           <p>
-            <strong className="text-foreground">Aulas de matwork:</strong> pequenos grupos de máximo 3 pessoas, com utensílios como softball e magic circle.
+            <strong className="text-foreground">{t("Aulas de matwork:")}</strong>
+            {" " +
+              t(
+                "pequenos grupos de máximo 3 pessoas, com utensílios como softball e magic circle.",
+              ) +
+              " "}
           </p>
           <p>
-            As aulas de aparelhos são agendadas conforme a disponibilidade do aluno e do professor.
+            {" " +
+              t(
+                "As aulas de aparelhos são agendadas conforme a disponibilidade do aluno e do professor.",
+              ) +
+              " "}
           </p>
           <p>
-            As aulas de matwork acontecem às segundas e quartas-feiras às 10h (com possibilidade de abertura de mais horários).
+            {" " +
+              t(
+                "As aulas de matwork acontecem às segundas e quartas-feiras às 10h (com possibilidade de abertura de mais horários).",
+              ) +
+              " "}
           </p>
         </div>
         <div className="mt-8 text-center">
@@ -500,7 +540,7 @@ function Classes() {
             rel="noopener noreferrer"
             className="inline-block rounded-sm bg-primary px-8 py-4 text-xs tracking-[0.18em] uppercase text-primary-foreground transition-opacity hover:opacity-90"
           >
-            Marcar a minha aula
+            {" " + t("Marcar a minha aula") + " "}
           </a>
         </div>
       </Reveal>
@@ -509,33 +549,31 @@ function Classes() {
 }
 
 function Schedule() {
+  const { t } = useLanguage();
   return (
     <Section id="horarios">
       <Reveal>
-        <SectionHeading
-          eyebrow="Horários"
-          title="Quando podes praticar connosco"
-        />
+        <SectionHeading eyebrow={t("Horários")} title={t("Quando podes praticar connosco")} />
       </Reveal>
       <div className="mt-14 grid gap-6 md:grid-cols-2">
         <Reveal>
           <div className="h-full border border-border bg-card p-8">
             <div className="flex items-center gap-3">
               <Clock className="size-5 text-sage-deep" />
-              <h3 className="text-2xl">Funcionamento do estúdio</h3>
+              <h3 className="text-2xl">{t("Funcionamento do estúdio")}</h3>
             </div>
             <ul className="mt-6 space-y-4 text-sm">
               <li className="flex items-baseline justify-between gap-4 border-b border-border pb-4">
-                <span>Segunda a sexta feira</span>
-                <span className="text-muted-foreground">08:00 às 20:00</span>
+                <span>{t("Segunda a sexta feira")}</span>
+                <span className="text-muted-foreground">{t("08:00 às 20:00")}</span>
               </li>
               <li className="flex items-baseline justify-between gap-4 border-b border-border pb-4">
-                <span>Sábado</span>
-                <span className="text-muted-foreground">Manhã</span>
+                <span>{t("Sábado")}</span>
+                <span className="text-muted-foreground">{t("Manhã")}</span>
               </li>
               <li className="flex items-baseline justify-between gap-4">
-                <span>Feriados</span>
-                <span className="text-muted-foreground">Encerrado</span>
+                <span>{t("Feriados")}</span>
+                <span className="text-muted-foreground">{t("Encerrado")}</span>
               </li>
             </ul>
           </div>
@@ -544,28 +582,31 @@ function Schedule() {
           <div className="h-full border border-border bg-card p-8">
             <div className="flex items-center gap-3">
               <Clock className="size-5 text-sage-deep" />
-              <h3 className="text-2xl">Aulas de Matwork</h3>
+              <h3 className="text-2xl">{t("Aulas de Matwork")}</h3>
             </div>
             <ul className="mt-6 space-y-4 text-sm">
               <li className="flex items-baseline justify-between gap-4 border-b border-border pb-4">
-                <span>Segunda feira</span>
-                <span className="text-muted-foreground">10h</span>
+                <span>{t("Segunda feira")}</span>
+                <span className="text-muted-foreground">{t("10h")}</span>
               </li>
               <li className="flex items-baseline justify-between gap-4">
-                <span>Quarta feira</span>
-                <span className="text-muted-foreground">10h</span>
+                <span>{t("Quarta feira")}</span>
+                <span className="text-muted-foreground">{t("10h")}</span>
               </li>
             </ul>
             <p className="mt-4 text-xs leading-relaxed text-muted-foreground">
-              Possibilidade de abertura de mais horários mediante procura.
+              {" " + t("Possibilidade de abertura de mais horários mediante procura.") + " "}
             </p>
           </div>
         </Reveal>
       </div>
       <Reveal delay={160}>
         <div className="mt-8 border border-border bg-accent/60 p-6 text-sm leading-relaxed text-accent-foreground">
-          Marcações obrigatórias. Número de vagas limitado por aula. Aulas individuais
-          ou em dupla são marcadas mediante disponibilidade do aluno e do professor.
+          {" " +
+            t(
+              "Marcações obrigatórias. Número de vagas limitado por aula. Aulas individuais ou em dupla são marcadas mediante disponibilidade do aluno e do professor.",
+            ) +
+            " "}
         </div>
       </Reveal>
     </Section>
@@ -573,13 +614,16 @@ function Schedule() {
 }
 
 function Studio() {
+  const { t } = useLanguage();
   return (
     <Section id="estudio" className="bg-cream">
       <Reveal>
         <SectionHeading
-          eyebrow="O estúdio"
-          title="Um espaço acolhedor, pensado ao detalhe"
-          intro="Chão em madeira clara, espelhos amplos, plantas e cestos em rattan com acessórios. Um estúdio com equipamento profissional: Reformer, Cadillac, Eletric Chair, Wunda Chair, Ladder Barrel, Small Barrel, Spine Corrector, Foot Corrector e Pedi Pole."
+          eyebrow={t("O estúdio")}
+          title={t("Um espaço acolhedor, pensado ao detalhe")}
+          intro={t(
+            "Chão em madeira clara, espelhos amplos, plantas e cestos em rattan com acessórios. Um estúdio com equipamento profissional: Reformer, Cadillac, Eletric Chair, Wunda Chair, Ladder Barrel, Small Barrel, Spine Corrector, Foot Corrector e Pedi Pole.",
+          )}
         />
       </Reveal>
       <StudioGallery />
@@ -588,11 +632,13 @@ function Studio() {
 }
 
 function StudioGallery() {
+  const { t } = useLanguage();
   const [index, setIndex] = useState(0);
   const touchStartX = useRef<number | null>(null);
   const total = GALLERY.length;
   const goTo = (next: number) => setIndex(((next % total) + total) % total);
-  const current = GALLERY[index]!;
+  const current = GALLERY[index];
+  if (!current) return null;
 
   return (
     <div className="mt-14">
@@ -613,13 +659,13 @@ function StudioGallery() {
           <img
             key={current.src}
             src={current.src}
-            alt={current.alt}
+            alt={t(current.alt)}
             className="gallery-fade aspect-[3/4] w-full object-cover sm:aspect-[4/5]"
           />
           <button
             type="button"
             onClick={() => goTo(index - 1)}
-            aria-label="Fotografia anterior"
+            aria-label={t("Fotografia anterior")}
             className="absolute top-1/2 left-3 grid size-11 -translate-y-1/2 place-items-center rounded-full bg-background/85 text-foreground shadow-sm backdrop-blur transition-opacity hover:opacity-90"
           >
             <ChevronLeft className="size-5" />
@@ -627,7 +673,7 @@ function StudioGallery() {
           <button
             type="button"
             onClick={() => goTo(index + 1)}
-            aria-label="Fotografia seguinte"
+            aria-label={t("Fotografia seguinte")}
             className="absolute top-1/2 right-3 grid size-11 -translate-y-1/2 place-items-center rounded-full bg-background/85 text-foreground shadow-sm backdrop-blur transition-opacity hover:opacity-90"
           >
             <ChevronRight className="size-5" />
@@ -644,7 +690,7 @@ function StudioGallery() {
               key={item.src}
               type="button"
               onClick={() => goTo(i)}
-              aria-label={`Ver fotografia ${i + 1}: ${item.alt}`}
+              aria-label={`${t("Ver fotografia")} ${i + 1}: ${t(item.alt)}`}
               aria-current={i === index}
               className={cn(
                 "shrink-0 overflow-hidden rounded-sm border transition-opacity",
@@ -655,7 +701,7 @@ function StudioGallery() {
             >
               <img
                 src={item.src}
-                alt=""
+                alt={t("")}
                 loading="lazy"
                 className="h-16 w-14 object-cover sm:h-20 sm:w-16"
               />
@@ -668,21 +714,24 @@ function StudioGallery() {
 }
 
 function Pricing() {
+  const { t } = useLanguage();
   return (
     <Section id="precos">
       <Reveal>
         <SectionHeading
-          eyebrow="Preços e planos"
-          title="Planos flexíveis, ao teu ritmo"
-          intro="Escolhemos o plano contigo, de acordo com a frequência e o formato de aula que fazem sentido para a tua rotina."
+          eyebrow={t("Preços e planos")}
+          title={t("Planos flexíveis, ao teu ritmo")}
+          intro={t(
+            "Escolhemos o plano contigo, de acordo com a frequência e o formato de aula que fazem sentido para a tua rotina.",
+          )}
         />
       </Reveal>
       <div className="mt-14 overflow-hidden border border-border bg-card">
         <table className="w-full text-sm">
           <thead className="border-b border-border bg-nude/60 text-left text-xs tracking-[0.14em] uppercase text-muted-foreground">
             <tr>
-              <th className="px-6 py-4 font-normal">Serviço</th>
-              <th className="px-6 py-4 text-right font-normal">Preço</th>
+              <th className="px-6 py-4 font-normal">{t("Serviço")}</th>
+              <th className="px-6 py-4 text-right font-normal">{t("Preço")}</th>
             </tr>
           </thead>
           <tbody>
@@ -694,7 +743,7 @@ function Pricing() {
                   index % 2 === 1 && "bg-background/50",
                 )}
               >
-                <td className="px-6 py-4">{plan.name}</td>
+                <td className="px-6 py-4">{t(plan.name)}</td>
                 <td className="px-6 py-4 text-right font-medium">{plan.price}</td>
               </tr>
             ))}
@@ -702,27 +751,33 @@ function Pricing() {
         </table>
       </div>
       <p className="mt-4 text-center text-xs text-muted-foreground">
-        Todos os preços são por pessoa.
+        {" " + t("Todos os preços são por pessoa.") + " "}
       </p>
       <p className="mt-2 text-center text-xs text-muted-foreground">
-        * Ao valor da mensalidade ou pack acresce o valor do seguro de danos pessoais anual: 7,5€.
+        {" " +
+          t(
+            "* Ao valor da mensalidade ou pack acresce o valor do seguro de danos pessoais anual: 7,5€.",
+          ) +
+          " "}
       </p>
       <Reveal delay={120}>
         <div className="mt-10 grid gap-6 md:grid-cols-2">
           <div className="border border-border bg-card p-8">
-            <h3 className="text-xl">Mensalidade</h3>
+            <h3 className="text-xl">{t("Mensalidade")}</h3>
             <ul className="mt-4 space-y-2 text-sm leading-relaxed text-muted-foreground">
-              <li>Dia e horário fixos.</li>
-              <li>Desmarcação com 24h de antecedência.</li>
-              <li>Possibilidade de alterar horário mediante disponibilidade do professor.</li>
+              <li>{t("Dia e horário fixos.")}</li>
+              <li>{t("Desmarcação com 24h de antecedência.")}</li>
+              <li>
+                {t("Possibilidade de alterar horário mediante disponibilidade do professor.")}
+              </li>
             </ul>
           </div>
           <div className="border border-border bg-card p-8">
-            <h3 className="text-xl">Pack de aulas (5 ou 10 aulas)</h3>
+            <h3 className="text-xl">{t("Pack de aulas (5 ou 10 aulas)")}</h3>
             <ul className="mt-4 space-y-2 text-sm leading-relaxed text-muted-foreground">
-              <li>Sem compromisso de dia/horário fixo.</li>
-              <li>Agendamento semanal.</li>
-              <li>Cancelamento até 24h antes da aula.</li>
+              <li>{t("Sem compromisso de dia/horário fixo.")}</li>
+              <li>{t("Agendamento semanal.")}</li>
+              <li>{t("Cancelamento até 24h antes da aula.")}</li>
             </ul>
           </div>
         </div>
@@ -730,7 +785,11 @@ function Pricing() {
       <Reveal delay={160}>
         <div className="mt-10 border border-border bg-nude/60 p-8 text-center">
           <p className="text-sm leading-relaxed text-muted-foreground">
-            Fala connosco e indicamos o plano mais adequado ao teu objetivo e disponibilidade.
+            {" " +
+              t(
+                "Fala connosco e indicamos o plano mais adequado ao teu objetivo e disponibilidade.",
+              ) +
+              " "}
           </p>
           <a
             href={WHATSAPP_URL}
@@ -738,7 +797,7 @@ function Pricing() {
             rel="noopener noreferrer"
             className="mt-6 inline-block rounded-sm bg-primary px-8 py-4 text-xs tracking-[0.18em] uppercase text-primary-foreground transition-opacity hover:opacity-90"
           >
-            Pedir informações no WhatsApp
+            {" " + t("Pedir informações no WhatsApp") + " "}
           </a>
         </div>
       </Reveal>
@@ -747,23 +806,25 @@ function Pricing() {
 }
 
 function Testimonials() {
+  const { t } = useLanguage();
   const [active, setActive] = useState(0);
   const next = () => setActive((i) => (i + 1) % TESTIMONIALS.length);
   const prev = () => setActive((i) => (i - 1 + TESTIMONIALS.length) % TESTIMONIALS.length);
-  const current = TESTIMONIALS[active]!;
+  const current = TESTIMONIALS[active];
+  if (!current) return null;
 
   return (
     <Section id="testemunhos" className="bg-cream">
       <Reveal>
         <div className="mx-auto max-w-2xl text-center">
-          <p className="eyebrow">Testemunhos</p>
+          <p className="eyebrow">{t("Testemunhos")}</p>
           <h2 className="mt-4 text-3xl leading-[1.15] sm:text-4xl md:text-5xl">
-            5 estrelas por quem treina connosco
+            {" " + t("5 estrelas por quem treina connosco") + " "}
           </h2>
           <div className="mt-6 flex flex-col items-center gap-2">
             <Stars />
             <p className="text-sm text-muted-foreground">
-              Classificação média de 5,0 nas avaliações dos nossos alunos.
+              {" " + t("Classificação média de 5,0 nas avaliações dos nossos alunos.") + " "}
             </p>
           </div>
         </div>
@@ -773,17 +834,17 @@ function Testimonials() {
           <figure className="flex min-h-[260px] flex-col items-center border border-border bg-card px-8 py-10 text-center sm:px-12">
             <Stars />
             <blockquote className="mt-6 flex-1 text-base leading-relaxed text-muted-foreground sm:text-lg">
-              “{current.text}”
+              “{t(current.text)}”
             </blockquote>
             <figcaption className="mt-8 text-xs tracking-[0.16em] uppercase">
-              {current.name}
+              {t(current.name)}
             </figcaption>
           </figure>
           <div className="mt-6 flex items-center justify-center gap-4">
             <button
               type="button"
               onClick={prev}
-              aria-label="Testemunho anterior"
+              aria-label={t("Testemunho anterior")}
               className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-border bg-card text-foreground transition-colors hover:bg-muted"
             >
               <ChevronLeft className="size-5" />
@@ -794,10 +855,10 @@ function Testimonials() {
                   key={i}
                   type="button"
                   onClick={() => setActive(i)}
-                  aria-label={`Ver testemunho ${i + 1}`}
+                  aria-label={`${t("Ver testemunho")} ${i + 1}`}
                   className={cn(
                     "h-2.5 w-2.5 rounded-full transition-colors",
-                    i === active ? "bg-foreground" : "bg-border hover:bg-muted-foreground/40"
+                    i === active ? "bg-foreground" : "bg-border hover:bg-muted-foreground/40",
                   )}
                 />
               ))}
@@ -805,7 +866,7 @@ function Testimonials() {
             <button
               type="button"
               onClick={next}
-              aria-label="Testemunho seguinte"
+              aria-label={t("Testemunho seguinte")}
               className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-border bg-card text-foreground transition-colors hover:bg-muted"
             >
               <ChevronRight className="size-5" />
@@ -818,12 +879,13 @@ function Testimonials() {
 }
 
 function Faq() {
+  const { t } = useLanguage();
   return (
     <Section id="faq">
       <Reveal>
         <SectionHeading
-          eyebrow="Perguntas frequentes"
-          title="Tudo o que precisas de saber antes da primeira aula"
+          eyebrow={t("Perguntas frequentes")}
+          title={t("Tudo o que precisas de saber antes da primeira aula")}
         />
       </Reveal>
       <Reveal delay={100}>
@@ -831,10 +893,10 @@ function Faq() {
           {FAQS.map((item) => (
             <AccordionItem key={item.q} value={item.q} className="border-border">
               <AccordionTrigger className="py-6 text-left text-base font-normal hover:no-underline sm:text-lg">
-                {item.q}
+                {t(item.q)}
               </AccordionTrigger>
               <AccordionContent className="pb-6 text-sm leading-relaxed text-muted-foreground">
-                {item.a}
+                {t(item.a)}
               </AccordionContent>
             </AccordionItem>
           ))}
@@ -845,13 +907,16 @@ function Faq() {
 }
 
 function Team() {
+  const { t } = useLanguage();
   return (
     <Section id="equipa" className="bg-cream">
       <Reveal>
         <SectionHeading
-          eyebrow="A nossa equipa"
-          title="Quem acompanha cada movimento"
-          intro="Profissionais qualificados, com olhar atento e uma abordagem próxima, para que cada aula seja segura, eficaz e personalizada."
+          eyebrow={t("A nossa equipa")}
+          title={t("Quem acompanha cada movimento")}
+          intro={t(
+            "Profissionais qualificados, com olhar atento e uma abordagem próxima, para que cada aula seja segura, eficaz e personalizada.",
+          )}
         />
       </Reveal>
       <div className="mt-14 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
@@ -861,28 +926,28 @@ function Team() {
               {member.photo ? (
                 <img
                   src={member.photo}
-                  alt={`Fotografia de ${member.name}`}
+                  alt={`${t("Fotografia de")} ${member.name}`}
                   className="aspect-[4/5] w-full object-cover"
                 />
               ) : (
                 <div className="flex aspect-[4/5] w-full items-center justify-center bg-background/50 text-sm text-muted-foreground">
-                  Fotografia a adicionar.
+                  {" " + t("Fotografia a adicionar.") + " "}
                 </div>
               )}
               <div className="flex flex-1 flex-col p-8">
-                <h3 className="text-xl">{member.name}</h3>
+                <h3 className="text-xl">{t(member.name)}</h3>
                 {member.role ? (
                   <p className="mt-1 text-xs tracking-[0.14em] uppercase text-sage-deep">
-                    {member.role}
+                    {t(member.role)}
                   </p>
                 ) : null}
                 {member.bio ? (
                   <p className="mt-4 flex-1 text-sm leading-relaxed text-muted-foreground">
-                    {member.bio}
+                    {t(member.bio)}
                   </p>
                 ) : (
                   <div className="mt-4 flex flex-1 items-center justify-center rounded-sm border border-dashed border-border bg-background/50 p-8 text-center text-sm text-muted-foreground">
-                    Bio a adicionar.
+                    {" " + t("Bio a adicionar.") + " "}
                   </div>
                 )}
               </div>
@@ -895,13 +960,16 @@ function Team() {
 }
 
 function Contacts() {
+  const { t } = useLanguage();
   return (
     <Section id="contactos">
       <Reveal>
         <SectionHeading
-          eyebrow="Contactos"
-          title="Marca a tua aula no Core&More"
-          intro="Estamos em Matosinhos, a poucos minutos do centro. Escreve-nos e respondemos com as próximas vagas disponíveis."
+          eyebrow={t("Contactos")}
+          title={t("Marca a tua aula no Core&More")}
+          intro={t(
+            "Estamos em Matosinhos, a poucos minutos do centro. Escreve-nos e respondemos com as próximas vagas disponíveis.",
+          )}
         />
       </Reveal>
 
@@ -917,7 +985,7 @@ function Contacts() {
               <MapPin className="mt-0.5 size-5 shrink-0 text-sage-deep" />
               <span>
                 <span className="block text-xs tracking-[0.16em] uppercase text-muted-foreground">
-                  Morada
+                  {" " + t("Morada") + " "}
                 </span>
                 <span className="mt-1 block">{ADDRESS}</span>
               </span>
@@ -929,7 +997,7 @@ function Contacts() {
               <Phone className="mt-0.5 size-5 shrink-0 text-sage-deep" />
               <span>
                 <span className="block text-xs tracking-[0.16em] uppercase text-muted-foreground">
-                  Telefone
+                  {" " + t("Telefone") + " "}
                 </span>
                 <span className="mt-1 block">{PHONE_DISPLAY}</span>
               </span>
@@ -943,9 +1011,9 @@ function Contacts() {
               <MessageCircle className="mt-0.5 size-5 shrink-0 text-sage-deep" />
               <span>
                 <span className="block text-xs tracking-[0.16em] uppercase text-muted-foreground">
-                  WhatsApp
+                  {" " + t("WhatsApp") + " "}
                 </span>
-                <span className="mt-1 block">Falar connosco agora</span>
+                <span className="mt-1 block">{t("Falar connosco agora")}</span>
               </span>
             </a>
             <a
@@ -957,15 +1025,15 @@ function Contacts() {
               <Instagram className="mt-0.5 size-5 shrink-0 text-sage-deep" />
               <span>
                 <span className="block text-xs tracking-[0.16em] uppercase text-muted-foreground">
-                  Instagram
+                  {" " + t("Instagram") + " "}
                 </span>
-                <span className="mt-1 block">@coreandmore_porto</span>
+                <span className="mt-1 block">{t("@coreandmore_porto")}</span>
               </span>
             </a>
 
             <div className="overflow-hidden border border-border">
               <iframe
-                title="Localização do Core&More Pilates Studio em Matosinhos"
+                title={t("Localização do Core&More Pilates Studio em Matosinhos")}
                 src="https://www.google.com/maps?q=R.%20Dom%20Jo%C3%A3o%20I%2C%20292%2C%204450-189%20Matosinhos&output=embed"
                 width="100%"
                 height="300"
@@ -979,9 +1047,13 @@ function Contacts() {
 
         <Reveal delay={120}>
           <div className="flex h-full flex-col justify-center border border-border bg-card p-8">
-            <h3 className="text-2xl">Fala connosco pelo WhatsApp</h3>
+            <h3 className="text-2xl">{t("Fala connosco pelo WhatsApp")}</h3>
             <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-              A forma mais rápida de marcar a tua aula ou esclarecer dúvidas. Responderemos com as próximas vagas disponíveis.
+              {" " +
+                t(
+                  "A forma mais rápida de marcar a tua aula ou esclarecer dúvidas. Responderemos com as próximas vagas disponíveis.",
+                ) +
+                " "}
             </p>
 
             <a
@@ -991,12 +1063,14 @@ function Contacts() {
               className="mt-8 flex items-center justify-center gap-3 rounded-sm bg-sage-deep px-8 py-4 text-xs tracking-[0.18em] uppercase text-primary-foreground transition-opacity hover:opacity-90"
             >
               <MessageCircle className="size-5" />
-              Enviar mensagem no WhatsApp
+              {" " + t("Enviar mensagem no WhatsApp") + " "}
             </a>
 
             <p className="mt-6 text-xs leading-relaxed text-muted-foreground">
-              Também podes ligar para {PHONE_DISPLAY} ou enviar mensagem direta no Instagram.
-              Estamos na {ADDRESS}.
+              {" " + t("Também podes ligar para") + " "}
+              {PHONE_DISPLAY}
+              {" " + t("ou enviar mensagem direta no Instagram. Estamos na") + " "}
+              {ADDRESS}.
             </p>
           </div>
         </Reveal>
@@ -1004,4 +1078,3 @@ function Contacts() {
     </Section>
   );
 }
-

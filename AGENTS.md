@@ -8,3 +8,6 @@
 > Commits you push to the connected branch sync back to Lovable and show up in
 > the editor, so keep the branch in a working state.
 <!-- LOVABLE:END -->
+
+- Keep website translations in the site language dictionary and use the shared language context for visible text and accessible labels, so every section changes together without altering prices or contact links.
+- Store the selected website language only as a browser preference, and initialise in Portuguese before reading it after hydration to keep server and browser rendering consistent.

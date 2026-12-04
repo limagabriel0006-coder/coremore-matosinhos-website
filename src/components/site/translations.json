@@ -1,0 +1,1076 @@
+{
+  "Aulas com aparelhos": {
+    "en": "Equipment classes",
+    "es": "Clases con aparatos",
+    "fr": "Cours sur appareils",
+    "de": "Gerätetraining"
+  },
+  "Todos os níveis": {
+    "en": "All levels",
+    "es": "Todos los niveles",
+    "fr": "Tous niveaux",
+    "de": "Alle Niveaus"
+  },
+  "50 minutos": {
+    "en": "50 minutes",
+    "es": "50 minutos",
+    "fr": "50 minutes",
+    "de": "50 Minuten"
+  },
+  "As aulas de equipamentos são realizadas em aparelhos como o Reformer, Cadillac ou Wunda Chair. São aulas dinâmicas, adaptadas a cada indivíduo, cujo objetivo passa por fortalecer o centro e as extremidades, melhorar a flexibilidade e tonificar o corpo de forma generalizada.": {
+    "en": "Equipment classes use apparatus such as the Reformer, Cadillac or Wunda Chair. These dynamic sessions are adapted to each person, aiming to strengthen the core and limbs, improve flexibility and tone the whole body.",
+    "es": "Las clases se realizan en aparatos como el Reformer, Cadillac o Wunda Chair. Son clases dinámicas, adaptadas a cada persona, cuyo objetivo es fortalecer el centro y las extremidades, mejorar la flexibilidad y tonificar todo el cuerpo.",
+    "fr": "Les cours se déroulent sur des appareils tels que le Reformer, le Cadillac ou la Wunda Chair. Ces séances dynamiques sont adaptées à chaque personne pour renforcer le centre et les membres, améliorer la souplesse et tonifier l'ensemble du corps.",
+    "de": "Das Training findet an Geräten wie Reformer, Cadillac oder Wunda Chair statt. Die dynamischen Stunden werden individuell angepasst, um Körpermitte und Gliedmaßen zu stärken, die Beweglichkeit zu verbessern und den gesamten Körper zu kräftigen."
+  },
+  "Aulas grupo equipamentos": {
+    "en": "Small-group equipment classes",
+    "es": "Clases en grupo con aparatos",
+    "fr": "Cours sur appareils en petit groupe",
+    "de": "Gerätetraining in Kleingruppen"
+  },
+  "Aulas em grupo reduzidos, onde a utilização do estúdio é partilhada por 3 alunos (limite máximo), sendo a aula orientada individualmente e cada aluno realiza a aula nos equipamentos (Reformer, Cadillac ou Chair).": {
+    "en": "Small-group classes with a maximum of 3 students sharing the studio. Each student receives individual guidance and works on the equipment (Reformer, Cadillac or Chair).",
+    "es": "Clases en grupos reducidos, con un máximo de 3 alumnos que comparten el estudio. Cada alumno recibe orientación individual y realiza su clase en los aparatos (Reformer, Cadillac o Chair).",
+    "fr": "Cours en petit groupe, avec un maximum de 3 élèves partageant le studio. Chaque élève bénéficie d'un accompagnement individuel et travaille sur les appareils (Reformer, Cadillac ou Chair).",
+    "de": "Kleingruppen mit höchstens 3 Teilnehmenden, die sich das Studio teilen. Jede Person wird individuell angeleitet und trainiert an den Geräten (Reformer, Cadillac oder Chair)."
+  },
+  "Aulas de matwork": {
+    "en": "Matwork classes",
+    "es": "Clases de matwork",
+    "fr": "Cours de matwork",
+    "de": "Matwork-Kurse"
+  },
+  "Aulas realizadas no colchão, trabalhando com o peso do corpo e alguns utensílios como o magic circle e o small barrel, respeitando sempre os princípios do método Pilates.": {
+    "en": "Classes on the mat, using body weight and accessories such as the magic circle and small barrel, always respecting the principles of the Pilates method.",
+    "es": "Clases en colchoneta, trabajando con el peso corporal y accesorios como el magic circle y el small barrel, respetando siempre los principios del método Pilates.",
+    "fr": "Cours sur tapis, utilisant le poids du corps et des accessoires tels que le magic circle et le small barrel, dans le respect des principes de la méthode Pilates.",
+    "de": "Training auf der Matte mit dem eigenen Körpergewicht und Hilfsmitteln wie Magic Circle und Small Barrel, stets nach den Prinzipien der Pilates-Methode."
+  },
+  "PT - 1x/semana": {
+    "en": "PT - once/week",
+    "es": "PT - 1 vez/semana",
+    "fr": "PT - 1 fois/semaine",
+    "de": "PT - 1x/Woche"
+  },
+  "PT - 2x/semana": {
+    "en": "PT - twice/week",
+    "es": "PT - 2 veces/semana",
+    "fr": "PT - 2 fois/semaine",
+    "de": "PT - 2x/Woche"
+  },
+  "PT - 3x/semana": {
+    "en": "PT - 3 times/week",
+    "es": "PT - 3 veces/semana",
+    "fr": "PT - 3 fois/semaine",
+    "de": "PT - 3x/Woche"
+  },
+  "PT DUO - 1x/semana": {
+    "en": "PT DUO - once/week",
+    "es": "PT DUO - 1 vez/semana",
+    "fr": "PT DUO - 1 fois/semaine",
+    "de": "PT DUO - 1x/Woche"
+  },
+  "PT DUO - 2x/semana": {
+    "en": "PT DUO - twice/week",
+    "es": "PT DUO - 2 veces/semana",
+    "fr": "PT DUO - 2 fois/semaine",
+    "de": "PT DUO - 2x/Woche"
+  },
+  "Grupo equipamentos - 1x/semana": {
+    "en": "Equipment group - once/week",
+    "es": "Grupo con aparatos - 1 vez/semana",
+    "fr": "Groupe sur appareils - 1 fois/semaine",
+    "de": "Gerätegruppe - 1x/Woche"
+  },
+  "Grupo equipamentos - 2x/semana": {
+    "en": "Equipment group - twice/week",
+    "es": "Grupo con aparatos - 2 veces/semana",
+    "fr": "Groupe sur appareils - 2 fois/semaine",
+    "de": "Gerätegruppe - 2x/Woche"
+  },
+  "Pack Individual 5x": {
+    "en": "Individual pack, 5 classes",
+    "es": "Pack individual de 5 clases",
+    "fr": "Pack individuel de 5 cours",
+    "de": "Einzelpaket, 5 Stunden"
+  },
+  "Pack Individual 10x": {
+    "en": "Individual pack, 10 classes",
+    "es": "Pack individual de 10 clases",
+    "fr": "Pack individuel de 10 cours",
+    "de": "Einzelpaket, 10 Stunden"
+  },
+  "Pack Duo 5x": {
+    "en": "Duo pack, 5 classes",
+    "es": "Pack dúo de 5 clases",
+    "fr": "Pack duo de 5 cours",
+    "de": "Duo-Paket, 5 Stunden"
+  },
+  "Pack Duo 10x": {
+    "en": "Duo pack, 10 classes",
+    "es": "Pack dúo de 10 clases",
+    "fr": "Pack duo de 10 cours",
+    "de": "Duo-Paket, 10 Stunden"
+  },
+  "Matwork 1x/semana": {
+    "en": "Matwork once/week",
+    "es": "Matwork 1 vez/semana",
+    "fr": "Matwork 1 fois/semaine",
+    "de": "Matwork 1x/Woche"
+  },
+  "Matwork 2x/semana": {
+    "en": "Matwork twice/week",
+    "es": "Matwork 2 veces/semana",
+    "fr": "Matwork 2 fois/semaine",
+    "de": "Matwork 2x/Woche"
+  },
+  "Aula avulso": {
+    "en": "Single class",
+    "es": "Clase suelta",
+    "fr": "Cours à l'unité",
+    "de": "Einzelstunde"
+  },
+  "Aula experimental": {
+    "en": "Trial class",
+    "es": "Clase de prueba",
+    "fr": "Cours d'essai",
+    "de": "Probestunde"
+  },
+  "Aula grupo experimental": {
+    "en": "Group trial class",
+    "es": "Clase de prueba en grupo",
+    "fr": "Cours d'essai en groupe",
+    "de": "Gruppen-Probestunde"
+  },
+  "Excelente local, a Filipa é uma professora de Pilates excecional, muito atenciosa, dedicada e com um enorme conhecimento.": {
+    "en": "An excellent place. Filipa is an exceptional Pilates teacher, very attentive and dedicated, with a wealth of knowledge.",
+    "es": "Un lugar excelente. Filipa es una profesora de Pilates excepcional, muy atenta, dedicada y con enormes conocimientos.",
+    "fr": "Un excellent endroit. Filipa est une professeure de Pilates exceptionnelle, très attentive, dévouée et dotée de grandes connaissances.",
+    "de": "Ein hervorragender Ort. Filipa ist eine außergewöhnliche Pilates-Lehrerin, sehr aufmerksam, engagiert und mit einem enormen Fachwissen."
+  },
+  "Excelente estúdio de Pilates. A Pipa é uma fisioterapeuta dedicada e que pensa em cada pessoa individualmente, sempre atenta à necessidade de cada um. O espaço é muito agradável e com aparelhos novos.": {
+    "en": "An excellent Pilates studio. Pipa is a dedicated physiotherapist who considers each person individually, always attentive to their needs. The space is very pleasant, with new equipment.",
+    "es": "Excelente estudio de Pilates. Pipa es una fisioterapeuta dedicada que piensa en cada persona individualmente, siempre atenta a sus necesidades. El espacio es muy agradable y tiene aparatos nuevos.",
+    "fr": "Un excellent studio de Pilates. Pipa est une kinésithérapeute dévouée qui considère chaque personne individuellement, toujours attentive à ses besoins. L'espace est très agréable et les appareils sont neufs.",
+    "de": "Ein hervorragendes Pilates-Studio. Pipa ist eine engagierte Physiotherapeutin, die jeden Menschen individuell betrachtet und stets auf seine Bedürfnisse eingeht. Die Räume sind sehr angenehm und die Geräte neu."
+  },
+  "A Filipa é a melhor professora que qualquer pessoa pode desejar quando faz pilates! Está sempre atenta e adapta as aulas ao máximo possível aos nossos objetivos.": {
+    "en": "Filipa is the best teacher anyone could wish for when doing Pilates! She is always attentive and adapts the classes to our goals as much as possible.",
+    "es": "¡Filipa es la mejor profesora que cualquiera podría desear para practicar Pilates! Siempre está atenta y adapta las clases al máximo a nuestros objetivos.",
+    "fr": "Filipa est la meilleure professeure que l'on puisse souhaiter pour faire du Pilates ! Elle est toujours attentive et adapte les cours au mieux à nos objectifs.",
+    "de": "Filipa ist die beste Lehrerin, die man sich für Pilates wünschen kann! Sie ist immer aufmerksam und passt das Training so gut wie möglich an unsere Ziele an."
+  },
+  "As aulas são ótimas e o estúdio muito agradável. A Filipa é muito profissional e querida. Recomendo imenso!": {
+    "en": "The classes are great and the studio is very pleasant. Filipa is very professional and kind. Highly recommended!",
+    "es": "Las clases son estupendas y el estudio muy agradable. Filipa es muy profesional y amable. ¡Lo recomiendo muchísimo!",
+    "fr": "Les cours sont excellents et le studio très agréable. Filipa est très professionnelle et adorable. Je recommande vivement !",
+    "de": "Die Stunden sind großartig und das Studio sehr angenehm. Filipa ist sehr professionell und herzlich. Sehr empfehlenswert!"
+  },
+  "A Prof. Filipa Leal é uma especialista de topo. Cada aula é ajustada a um plano específico, bem elaborado, com propósito, e os resultados surgem logo após um curto período de aulas. Não basta fazer, é preciso saber fazer, e aqui estamos muito bem entregues com acompanhamento fisioterapêutico.": {
+    "en": "Filipa Leal is a top specialist. Each class follows a specific, carefully designed plan with a clear purpose, and results appear after just a short period of classes. It is not enough to do the exercises, you need to know how to do them, and here we are in excellent hands with physiotherapy guidance.",
+    "es": "La profesora Filipa Leal es una especialista de primer nivel. Cada clase sigue un plan específico, bien elaborado y con propósito, y los resultados aparecen tras un breve periodo de clases. No basta con hacer, hay que saber hacer, y aquí estamos en excelentes manos con acompañamiento fisioterapéutico.",
+    "fr": "Filipa Leal est une spécialiste de premier plan. Chaque cours suit un programme spécifique, soigneusement élaboré et réfléchi, et les résultats se manifestent après une courte période de cours. Il ne suffit pas de faire, il faut savoir faire, et ici nous sommes entre de très bonnes mains avec un accompagnement en kinésithérapie.",
+    "de": "Filipa Leal ist eine erstklassige Spezialistin. Jede Stunde folgt einem gezielten, sorgfältig ausgearbeiteten Plan, und schon nach kurzer Zeit zeigen sich Ergebnisse. Es reicht nicht, Übungen zu machen, man muss wissen, wie. Hier sind wir mit physiotherapeutischer Begleitung in besten Händen."
+  },
+  "Preciso de ter experiência prévia para começar?": {
+    "en": "Do I need previous experience to start?",
+    "es": "¿Necesito experiencia previa para empezar?",
+    "fr": "Faut-il avoir de l'expérience pour commencer ?",
+    "de": "Brauche ich Vorerfahrung, um anzufangen?"
+  },
+  "Não. Recebemos alunos sem qualquer experiência em Pilates. A primeira sessão serve para conhecer o seu corpo, o seu historial e os seus objetivos, e a partir daí construímos um plano de treino com progressão adequada.": {
+    "en": "No. We welcome students with no Pilates experience. The first session helps us understand your body, your history and your goals, and from there we build a training plan with appropriate progression.",
+    "es": "No. Recibimos alumnos sin experiencia en Pilates. La primera sesión sirve para conocer tu cuerpo, tu historial y tus objetivos, y a partir de ahí construimos un plan de entrenamiento con una progresión adecuada.",
+    "fr": "Non. Nous accueillons des élèves sans aucune expérience en Pilates. La première séance permet de connaître votre corps, votre parcours et vos objectifs, puis nous construisons un programme avec une progression adaptée.",
+    "de": "Nein. Auch ohne Pilates-Erfahrung sind Sie willkommen. In der ersten Stunde lernen wir Ihren Körper, Ihre Vorgeschichte und Ihre Ziele kennen und entwickeln darauf aufbauend einen Trainingsplan mit angemessener Steigerung."
+  },
+  "O que devo trazer e vestir para a aula?": {
+    "en": "What should I bring and wear to class?",
+    "es": "¿Qué debo llevar y vestir para la clase?",
+    "fr": "Que dois-je apporter et porter pour le cours ?",
+    "de": "Was sollte ich zum Training mitbringen und anziehen?"
+  },
+  "Roupa confortável que permita movimento e meias antiderrapantes. Temos água disponível. Todo o restante equipamento e acessórios são disponibilizados pelo estúdio.": {
+    "en": "Comfortable clothing that allows movement and non-slip socks. Water is available. All other equipment and accessories are provided by the studio.",
+    "es": "Ropa cómoda que permita moverse y calcetines antideslizantes. Tenemos agua disponible. El estudio proporciona el resto del equipamiento y los accesorios.",
+    "fr": "Des vêtements confortables permettant de bouger et des chaussettes antidérapantes. De l'eau est disponible. Le studio fournit tout le reste du matériel et des accessoires.",
+    "de": "Bequeme Kleidung mit Bewegungsfreiheit und rutschfeste Socken. Wasser ist vorhanden. Alle weiteren Geräte und Hilfsmittel stellt das Studio bereit."
+  },
+  "Como funciona a marcação e o cancelamento de aulas?": {
+    "en": "How do class bookings and cancellations work?",
+    "es": "¿Cómo funcionan las reservas y cancelaciones?",
+    "fr": "Comment fonctionnent les réservations et les annulations ?",
+    "de": "Wie funktionieren Buchungen und Absagen?"
+  },
+  "As marcações são obrigatórias e podem ser feitas por telefone ou WhatsApp. Pedimos que cancelamentos sejam comunicados com pelo menos 24 horas de antecedência, para que possamos libertar a vaga para outro aluno.": {
+    "en": "Booking is required and can be made by phone or WhatsApp. Please let us know about cancellations at least 24 hours in advance so we can offer the place to another student.",
+    "es": "La reserva es obligatoria y puede hacerse por teléfono o WhatsApp. Pedimos que las cancelaciones se comuniquen con al menos 24 horas de antelación para poder ofrecer la plaza a otro alumno.",
+    "fr": "La réservation est obligatoire et peut se faire par téléphone ou WhatsApp. Merci de prévenir au moins 24 heures à l'avance en cas d'annulation afin de libérer la place pour un autre élève.",
+    "de": "Eine Buchung ist erforderlich und kann telefonisch oder per WhatsApp erfolgen. Bitte sagen Sie mindestens 24 Stunden vorher ab, damit wir den Platz an eine andere Person vergeben können."
+  },
+  "Qual a diferença entre aula individual, em dupla e em pequeno grupo?": {
+    "en": "What is the difference between individual, duo and small-group classes?",
+    "es": "¿Qué diferencia hay entre clases individuales, en dúo y en grupos reducidos?",
+    "fr": "Quelle est la différence entre les cours individuels, en duo et en petit groupe ?",
+    "de": "Was unterscheidet Einzel-, Duo- und Kleingruppenstunden?"
+  },
+  "Na aula individual todo o plano é exclusivo para si. Em dupla, o plano é adaptado a duas pessoas com acompanhamento próximo. Em pequeno grupo mantemos um número reduzido de alunos, o que permite correção constante e um ambiente muito próximo.": {
+    "en": "In an individual class, the entire plan is exclusively yours. In a duo class, it is adapted to two people with close guidance. In small groups, we keep student numbers low, allowing ongoing correction and a very personal atmosphere.",
+    "es": "En la clase individual todo el plan es exclusivo para ti. En dúo, se adapta a dos personas con acompañamiento cercano. En grupos reducidos mantenemos pocos alumnos, lo que permite corrección constante y un ambiente muy cercano.",
+    "fr": "En cours individuel, le programme vous est entièrement dédié. En duo, il est adapté à deux personnes avec un suivi attentif. En petit groupe, le nombre limité d'élèves permet des corrections constantes et une ambiance conviviale.",
+    "de": "In der Einzelstunde ist der gesamte Plan auf Sie zugeschnitten. Im Duo wird er mit enger Betreuung an zwei Personen angepasst. In Kleingruppen ermöglichen wenige Teilnehmende laufende Korrekturen und eine persönliche Atmosphäre."
+  },
+  "O Pilates ajuda em problemas de coluna e postura?": {
+    "en": "Can Pilates help with back and posture problems?",
+    "es": "¿El Pilates ayuda con problemas de espalda y postura?",
+    "fr": "Le Pilates aide-t-il en cas de problèmes de dos et de posture ?",
+    "de": "Hilft Pilates bei Rücken- und Haltungsproblemen?"
+  },
+  "Sim. O trabalho de estabilização do core, mobilidade da coluna e consciência corporal são alguns dos pilares do método. As aulas são adaptadas ao seu quadro, com acompanhamento fisioterapêutico sempre que necessário.": {
+    "en": "Yes. Core stabilisation, spinal mobility and body awareness are some of the pillars of the method. Classes are adapted to your condition, with physiotherapy guidance whenever needed.",
+    "es": "Sí. La estabilización del core, la movilidad de la columna y la conciencia corporal son algunos de los pilares del método. Las clases se adaptan a tu situación, con acompañamiento fisioterapéutico cuando sea necesario.",
+    "fr": "Oui. La stabilisation du centre, la mobilité de la colonne et la conscience corporelle sont quelques-uns des piliers de la méthode. Les cours sont adaptés à votre situation, avec un accompagnement en kinésithérapie si nécessaire.",
+    "de": "Ja. Die Stabilisierung der Körpermitte, die Beweglichkeit der Wirbelsäule und das Körperbewusstsein gehören zu den Säulen der Methode. Die Stunden werden an Ihre Situation angepasst, bei Bedarf mit physiotherapeutischer Begleitung."
+  },
+  "Com que antecedência devo marcar a minha aula?": {
+    "en": "How far in advance should I book my class?",
+    "es": "¿Con cuánta antelación debo reservar mi clase?",
+    "fr": "Combien de temps à l'avance dois-je réserver ?",
+    "de": "Wie früh sollte ich meine Stunde buchen?"
+  },
+  "Recomendamos marcar com alguns dias de antecedência, sobretudo nos horários de manhã e fim de tarde, uma vez que o número de vagas por aula é limitado.": {
+    "en": "We recommend booking a few days ahead, especially for morning and late-afternoon slots, as places in each class are limited.",
+    "es": "Recomendamos reservar con unos días de antelación, especialmente por la mañana y al final de la tarde, ya que las plazas por clase son limitadas.",
+    "fr": "Nous conseillons de réserver quelques jours à l'avance, surtout le matin et en fin d'après-midi, car les places sont limitées.",
+    "de": "Wir empfehlen, einige Tage im Voraus zu buchen, besonders für Termine am Morgen und am späten Nachmittag, da die Plätze begrenzt sind."
+  },
+  "Vista geral do estúdio, com Reformers e luz natural": {
+    "en": "Studio overview with Reformers and natural light",
+    "es": "Vista general del estudio con Reformers y luz natural",
+    "fr": "Vue d'ensemble du studio avec Reformers et lumière naturelle",
+    "de": "Studioübersicht mit Reformern und Tageslicht"
+  },
+  "Sala principal do estúdio, com espelhos amplos": {
+    "en": "Main studio room with large mirrors",
+    "es": "Sala principal con grandes espejos",
+    "fr": "Salle principale avec de grands miroirs",
+    "de": "Hauptraum mit großen Spiegeln"
+  },
+  "Zona de Reformers, chão em madeira clara e planta": {
+    "en": "Reformer area with light wooden floor and a plant",
+    "es": "Zona de Reformers con suelo de madera clara y una planta",
+    "fr": "Espace Reformers avec parquet clair et plante",
+    "de": "Reformer-Bereich mit hellem Holzboden und Pflanze"
+  },
+  "Cadillac / Trapeze do estúdio": {
+    "en": "Studio Cadillac / Trapeze",
+    "es": "Cadillac / Trapeze del estudio",
+    "fr": "Cadillac / Trapeze du studio",
+    "de": "Cadillac / Trapeze im Studio"
+  },
+  "Reformers junto à parede de espelhos": {
+    "en": "Reformers beside the mirrored wall",
+    "es": "Reformers junto a la pared de espejos",
+    "fr": "Reformers près du mur de miroirs",
+    "de": "Reformer an der Spiegelwand"
+  },
+  "Zona de Reformers do estúdio": {
+    "en": "Studio Reformer area",
+    "es": "Zona de Reformers del estudio",
+    "fr": "Espace Reformers du studio",
+    "de": "Reformer-Bereich des Studios"
+  },
+  "Aula no Cadillac, exercício com molas": {
+    "en": "Cadillac class, spring exercise",
+    "es": "Clase en Cadillac, ejercicio con muelles",
+    "fr": "Cours sur Cadillac, exercice avec ressorts",
+    "de": "Cadillac-Training mit Federn"
+  },
+  "Exercício no Reformer, apoio dos pés na barra": {
+    "en": "Reformer exercise with feet on the bar",
+    "es": "Ejercicio en Reformer con pies en la barra",
+    "fr": "Exercice sur Reformer, pieds sur la barre",
+    "de": "Reformer-Übung mit Füßen auf der Stange"
+  },
+  "Trabalho de pernas com correias e molas": {
+    "en": "Leg work with straps and springs",
+    "es": "Trabajo de piernas con correas y muelles",
+    "fr": "Travail des jambes avec sangles et ressorts",
+    "de": "Beintraining mit Gurten und Federn"
+  },
+  "Exercício de extensão no Ladder Barrel": {
+    "en": "Extension exercise on the Ladder Barrel",
+    "es": "Ejercicio de extensión en Ladder Barrel",
+    "fr": "Exercice d'extension sur Ladder Barrel",
+    "de": "Streckübung am Ladder Barrel"
+  },
+  "Detalhe da barra em madeira do Ladder Barrel": {
+    "en": "Wooden Ladder Barrel bar detail",
+    "es": "Detalle de la barra de madera del Ladder Barrel",
+    "fr": "Détail de la barre en bois du Ladder Barrel",
+    "de": "Holzstange des Ladder Barrel im Detail"
+  },
+  "Detalhe do estofo em couro do Reformer": {
+    "en": "Reformer leather upholstery detail",
+    "es": "Detalle del tapizado de cuero del Reformer",
+    "fr": "Détail du revêtement en cuir du Reformer",
+    "de": "Lederpolster des Reformers im Detail"
+  },
+  "Detalhe do apoio de ombros do Reformer": {
+    "en": "Reformer shoulder rest detail",
+    "es": "Detalle del apoyo de hombros del Reformer",
+    "fr": "Détail de l'appui-épaules du Reformer",
+    "de": "Schulterstütze des Reformers im Detail"
+  },
+  "Detalhe da pega em madeira e couro": {
+    "en": "Wood and leather handle detail",
+    "es": "Detalle del agarre de madera y cuero",
+    "fr": "Détail de la poignée en bois et cuir",
+    "de": "Griff aus Holz und Leder im Detail"
+  },
+  "Detalhe das molas do equipamento": {
+    "en": "Equipment spring detail",
+    "es": "Detalle de los muelles del equipo",
+    "fr": "Détail des ressorts de l'appareil",
+    "de": "Gerätefedern im Detail"
+  },
+  "Chair clássica de Pilates em madeira clara": {
+    "en": "Classical Pilates Chair in light wood",
+    "es": "Chair clásica de Pilates en madera clara",
+    "fr": "Chair classique de Pilates en bois clair",
+    "de": "Klassischer Pilates Chair aus hellem Holz"
+  },
+  "Wunda Chair com pegas": {
+    "en": "Wunda Chair with handles",
+    "es": "Wunda Chair con agarres",
+    "fr": "Wunda Chair avec poignées",
+    "de": "Wunda Chair mit Griffen"
+  },
+  "Equipamento clássico de Pilates": {
+    "en": "Classical Pilates equipment",
+    "es": "Equipamiento de Pilates clásico",
+    "fr": "Équipement de Pilates classique",
+    "de": "Klassische Pilates-Geräte"
+  },
+  "Zona de matwork com tapetes, magic circle e acessórios": {
+    "en": "Matwork area with mats, magic circle and accessories",
+    "es": "Zona de matwork con colchonetas, magic circle y accesorios",
+    "fr": "Espace matwork avec tapis, magic circle et accessoires",
+    "de": "Matwork-Bereich mit Matten, Magic Circle und Zubehör"
+  },
+  "Cesto em rattan com tapetes, blocos e magic circles": {
+    "en": "Rattan basket with mats, blocks and magic circles",
+    "es": "Cesta de ratán con colchonetas, bloques y magic circles",
+    "fr": "Panier en rotin avec tapis, blocs et magic circles",
+    "de": "Rattankorb mit Matten, Blöcken und Magic Circles"
+  },
+  "Detalhe da receção do estúdio, armário em madeira e rattan": {
+    "en": "Studio reception detail with wood and rattan cabinet",
+    "es": "Detalle de recepción con armario de madera y ratán",
+    "fr": "Détail de l'accueil avec meuble en bois et rotin",
+    "de": "Empfangsbereich mit Holz- und Rattanschrank"
+  },
+  "Fisioterapeuta e instrutora/formadora de Pilates": {
+    "en": "Physiotherapist and Pilates instructor/trainer",
+    "es": "Fisioterapeuta e instructora/formadora de Pilates",
+    "fr": "Kinésithérapeute et instructrice/formatrice de Pilates",
+    "de": "Physiotherapeutin und Pilates-Lehrerin/Ausbilderin"
+  },
+  "Filipa Leal, proprietária do Core&More, licenciada em Fisioterapia desde 2011, trabalhou durante alguns anos na área de Fisioterapia Dermato-funcional e em Músculo-esquelética. Dedica-se no presente às aulas de Pilates, tendo formação em Pilates clássico pela Uno Pilates e Pilates clínico. É formadora de Pilates clínico pela APPI, na Bwizer.": {
+    "en": "Filipa Leal, owner of Core&More, graduated in Physiotherapy in 2011 and spent several years working in dermatofunctional and musculoskeletal physiotherapy. She now focuses on Pilates classes, having trained in classical Pilates at Uno Pilates and in clinical Pilates. She is an APPI clinical Pilates trainer at Bwizer.",
+    "es": "Filipa Leal, propietaria de Core&More, se graduó en Fisioterapia en 2011 y trabajó durante varios años en Fisioterapia dermatofuncional y musculoesquelética. Actualmente se dedica a las clases de Pilates, con formación en Pilates clásico por Uno Pilates y Pilates clínico. Es formadora de Pilates clínico por APPI en Bwizer.",
+    "fr": "Filipa Leal, propriétaire de Core&More, est diplômée en kinésithérapie depuis 2011. Elle a travaillé plusieurs années en kinésithérapie dermato-fonctionnelle et musculo-squelettique. Elle se consacre aujourd'hui aux cours de Pilates, formée en Pilates classique chez Uno Pilates et en Pilates clinique. Elle est formatrice en Pilates clinique APPI chez Bwizer.",
+    "de": "Filipa Leal, Inhaberin von Core&More, hat 2011 ihr Physiotherapiestudium abgeschlossen und mehrere Jahre in der dermatofunktionellen und muskuloskelettalen Physiotherapie gearbeitet. Heute widmet sie sich dem Pilates-Training, mit Ausbildungen in klassischem Pilates bei Uno Pilates und klinischem Pilates. Bei Bwizer ist sie APPI-Ausbilderin für klinisches Pilates."
+  },
+  "Fisioterapeuta e instrutora de Pilates": {
+    "en": "Physiotherapist and Pilates instructor",
+    "es": "Fisioterapeuta e instructora de Pilates",
+    "fr": "Kinésithérapeute et instructrice de Pilates",
+    "de": "Physiotherapeutin und Pilates-Lehrerin"
+  },
+  "Licenciada em Fisioterapia desde 2017, dedica-se fundamentalmente às áreas Músculo-esquelética e Dermato-funcional, trabalhando num gabinete de Fisioterapia. Dá aulas de Pilates a pequenos grupos e individuais. Tem formação em Pilates clínico Matwork desde 2019 e está a frequentar a formação de Pilates Clássico no estúdio To be Pilates.": {
+    "en": "A physiotherapy graduate since 2017, she mainly works in musculoskeletal and dermatofunctional physiotherapy in a physiotherapy practice. She teaches Pilates to small groups and individuals. Trained in clinical Matwork Pilates since 2019, she is currently attending classical Pilates training at To be Pilates studio.",
+    "es": "Graduada en Fisioterapia desde 2017, se dedica principalmente a las áreas musculoesquelética y dermatofuncional en un gabinete de Fisioterapia. Imparte Pilates a grupos reducidos y de forma individual. Tiene formación en Pilates clínico Matwork desde 2019 y cursa la formación de Pilates clásico en el estudio To be Pilates.",
+    "fr": "Diplômée en kinésithérapie depuis 2017, elle se consacre principalement aux domaines musculo-squelettique et dermato-fonctionnel dans un cabinet. Elle enseigne le Pilates en petit groupe et en individuel. Formée en Pilates clinique Matwork depuis 2019, elle suit une formation de Pilates classique au studio To be Pilates.",
+    "de": "Seit 2017 Physiotherapeutin, arbeitet sie vor allem im muskuloskelettalen und dermatofunktionellen Bereich in einer Physiotherapiepraxis. Sie unterrichtet Pilates in Kleingruppen und einzeln. Seit 2019 ist sie in klinischem Matwork-Pilates ausgebildet und absolviert derzeit die Ausbildung in klassischem Pilates im Studio To be Pilates."
+  },
+  "Instrutora de Pilates e Personal Trainer": {
+    "en": "Pilates instructor and Personal Trainer",
+    "es": "Instructora de Pilates y entrenadora personal",
+    "fr": "Instructrice de Pilates et coach sportif",
+    "de": "Pilates-Lehrerin und Personal Trainerin"
+  },
+  "Técnica de Exercício Físico desde 2023 e Personal Trainer. É uma apaixonada por Crossfit, tem o level 1 e dá aulas desta modalidade desde 2021. Começou por fazer formação de Pilates matwork na Promofit e está neste momento a terminar a de Pilates Clássico no estúdio To be Pilates.": {
+    "en": "A fitness professional since 2023 and a Personal Trainer. Passionate about Crossfit, she holds Level 1 and has also taught it since 2021. She began with Pilates matwork training at Promofit and is currently completing classical Pilates training at To be Pilates studio.",
+    "es": "Técnica de Ejercicio Físico desde 2023 y entrenadora personal. Apasionada del Crossfit, cuenta con el Level 1 e imparte esta modalidad desde 2021. Comenzó con formación en Pilates matwork en Promofit y está terminando la de Pilates clásico en el estudio To be Pilates.",
+    "fr": "Technicienne de l'exercice physique depuis 2023 et coach sportif. Passionnée de Crossfit, elle possède le Level 1 et enseigne cette discipline depuis 2021. Elle a commencé par une formation en Pilates matwork chez Promofit et termine actuellement sa formation en Pilates classique au studio To be Pilates.",
+    "de": "Seit 2023 Fitnesstrainerin und Personal Trainerin. Sie begeistert sich für Crossfit, besitzt Level 1 und unterrichtet diese Sportart seit 2021. Nach ihrer Matwork-Pilates-Ausbildung bei Promofit schließt sie derzeit die Ausbildung in klassischem Pilates im Studio To be Pilates ab."
+  },
+  "Classificação 5 estrelas": {
+    "en": "5-star rating",
+    "es": "Valoración de 5 estrellas",
+    "fr": "Note de 5 étoiles",
+    "de": "5-Sterne-Bewertung"
+  },
+  "Sala do Core&More Pilates Studio, com Reformers, chão em madeira clara e planta": {
+    "en": "Core&More Pilates Studio room with Reformers, light wooden floor and a plant",
+    "es": "Sala de Core&More Pilates Studio con Reformers, suelo de madera clara y una planta",
+    "fr": "Salle de Core&More Pilates Studio avec Reformers, parquet clair et plante",
+    "de": "Core&More Pilates Studio mit Reformern, hellem Holzboden und Pflanze"
+  },
+  "Pilates studio em Matosinhos": {
+    "en": "Pilates studio in Matosinhos",
+    "es": "Estudio de Pilates en Matosinhos",
+    "fr": "Studio de Pilates à Matosinhos",
+    "de": "Pilates-Studio in Matosinhos"
+  },
+  "Fortalecer a partir do core.": {
+    "en": "Strengthen from the core.",
+    "es": "Fortalecer desde el core.",
+    "fr": "Se renforcer à partir du centre.",
+    "de": "Stärke aus der Körpermitte."
+  },
+  "Um estúdio intimista de Pilates clássico em Matosinhos, com turmas reduzidas, equipamento profissional e acompanhamento próximo em cada movimento.": {
+    "en": "An intimate classical Pilates studio in Matosinhos, with small classes, professional equipment and close guidance in every movement.",
+    "es": "Un estudio íntimo de Pilates clásico en Matosinhos, con grupos reducidos, equipamiento profesional y acompañamiento cercano en cada movimiento.",
+    "fr": "Un studio intimiste de Pilates classique à Matosinhos, avec des petits groupes, du matériel professionnel et un accompagnement attentif à chaque mouvement.",
+    "de": "Ein persönliches Studio für klassisches Pilates in Matosinhos, mit kleinen Gruppen, professionellen Geräten und aufmerksamer Begleitung bei jeder Bewegung."
+  },
+  "Marcar Primeira Aula": {
+    "en": "Book your first class",
+    "es": "Reservar primera clase",
+    "fr": "Réserver le premier cours",
+    "de": "Erste Stunde buchen"
+  },
+  "Conhecer o Estúdio": {
+    "en": "Explore the studio",
+    "es": "Conocer el estudio",
+    "fr": "Découvrir le studio",
+    "de": "Studio entdecken"
+  },
+  "Sobre nós": {
+    "en": "About us",
+    "es": "Sobre nosotros",
+    "fr": "À propos",
+    "de": "Über uns"
+  },
+  "Qualidade em cada gesto.": {
+    "en": "Quality in every movement.",
+    "es": "Calidad en cada gesto.",
+    "fr": "La qualité dans chaque geste.",
+    "de": "Qualität in jeder Bewegung."
+  },
+  "O Core&More nasceu do desejo de criar um espaço onde o Pilates é praticado como foi pensado: com método, precisão e presença. Trabalhamos com o método Pilates nos equipamentos criados pelo autor deste método de treino, Joseph Pilates, com uma abordagem que respeita o corpo de cada aluno e a sua história.": {
+    "en": "Core&More was born from a desire to create a space where Pilates is practised as intended: with method, precision and presence. We use the Pilates method on equipment created by its author, Joseph Pilates, with an approach that respects each student's body and history.",
+    "es": "Core&More nació del deseo de crear un espacio donde el Pilates se practica como fue concebido: con método, precisión y presencia. Trabajamos con el método Pilates en los equipos creados por su autor, Joseph Pilates, con un enfoque que respeta el cuerpo de cada alumno y su historia.",
+    "fr": "Core&More est né du désir de créer un espace où le Pilates est pratiqué comme il a été conçu : avec méthode, précision et présence. Nous travaillons selon la méthode Pilates sur les appareils créés par son auteur, Joseph Pilates, avec une approche respectueuse du corps et du parcours de chaque élève.",
+    "de": "Core&More entstand aus dem Wunsch, einen Ort zu schaffen, an dem Pilates so praktiziert wird, wie es gedacht war: mit Methode, Präzision und Präsenz. Wir arbeiten nach der Pilates-Methode an Geräten ihres Erfinders Joseph Pilates und respektieren dabei den Körper und die Geschichte jedes Menschen."
+  },
+  "Abrimos portas a 3 de novembro de 2025, com um estúdio novo, acolhedor e cuidado ao detalhe, pensado para receber poucas pessoas de cada vez. Aqui não há multidões nem ruído, há tempo para corrigir, explicar e progredir.": {
+    "en": "We opened on 3 November 2025 with a new, welcoming studio, carefully designed to host just a few people at a time. Here there are no crowds or noise, but time to correct, explain and progress.",
+    "es": "Abrimos el 3 de noviembre de 2025 con un estudio nuevo, acogedor y cuidado al detalle, pensado para recibir a pocas personas a la vez. Aquí no hay multitudes ni ruido, hay tiempo para corregir, explicar y progresar.",
+    "fr": "Nous avons ouvert le 3 novembre 2025 avec un studio neuf, accueillant et soigné dans les moindres détails, conçu pour recevoir peu de personnes à la fois. Ici, pas de foule ni de bruit, mais du temps pour corriger, expliquer et progresser.",
+    "de": "Am 3. November 2025 eröffneten wir ein neues, einladendes und bis ins Detail durchdachtes Studio für wenige Menschen zugleich. Hier gibt es keine Menschenmengen und keinen Lärm, sondern Zeit für Korrekturen, Erklärungen und Fortschritte."
+  },
+  "Acreditamos que a consistência vale mais do que a intensidade e que uma boa aula se mede pela forma como o corpo se sente nos dias seguintes.": {
+    "en": "We believe consistency matters more than intensity, and that a good class is measured by how your body feels in the following days.",
+    "es": "Creemos que la constancia vale más que la intensidad y que una buena clase se mide por cómo se siente el cuerpo en los días siguientes.",
+    "fr": "Nous pensons que la régularité compte davantage que l'intensité et qu'un bon cours se mesure à la façon dont le corps se sent les jours suivants.",
+    "de": "Wir glauben, dass Beständigkeit wichtiger ist als Intensität und sich eine gute Stunde daran misst, wie sich der Körper in den folgenden Tagen fühlt."
+  },
+  "Pilates clínico e acompanhamento com olhar fisioterapêutico": {
+    "en": "Clinical Pilates with a physiotherapy-informed approach",
+    "es": "Pilates clínico y acompañamiento con enfoque fisioterapéutico",
+    "fr": "Pilates clinique et accompagnement avec une approche kinésithérapeutique",
+    "de": "Klinisches Pilates mit physiotherapeutischer Begleitung"
+  },
+  "Vista geral do estúdio Core&More, com Reformers e luz natural": {
+    "en": "Core&More studio overview with Reformers and natural light",
+    "es": "Vista general del estudio Core&More con Reformers y luz natural",
+    "fr": "Vue d'ensemble du studio Core&More avec Reformers et lumière naturelle",
+    "de": "Übersicht des Core&More Studios mit Reformern und Tageslicht"
+  },
+  "Aulas e serviços": {
+    "en": "Classes and services",
+    "es": "Clases y servicios",
+    "fr": "Cours et services",
+    "de": "Kurse und Angebote"
+  },
+  "Encontra o formato certo para ti": {
+    "en": "Find the right format for you",
+    "es": "Encuentra el formato ideal para ti",
+    "fr": "Trouvez le format qui vous convient",
+    "de": "Finden Sie das passende Format"
+  },
+  "Todas as aulas são acompanhadas de perto, com correção constante e progressão adaptada ao teu nível.": {
+    "en": "Every class is closely supervised, with ongoing correction and progression adapted to your level.",
+    "es": "Todas las clases cuentan con acompañamiento cercano, corrección constante y progresión adaptada a tu nivel.",
+    "fr": "Chaque cours bénéficie d'un suivi attentif, de corrections constantes et d'une progression adaptée à votre niveau.",
+    "de": "Jede Stunde wird aufmerksam begleitet, mit laufenden Korrekturen und einer Steigerung passend zu Ihrem Niveau."
+  },
+  "Nível": {
+    "en": "Level",
+    "es": "Nivel",
+    "fr": "Niveau",
+    "de": "Niveau"
+  },
+  "Duração": {
+    "en": "Duration",
+    "es": "Duración",
+    "fr": "Durée",
+    "de": "Dauer"
+  },
+  "Aulas em aparelhos:": {
+    "en": "Equipment classes:",
+    "es": "Clases con aparatos:",
+    "fr": "Cours sur appareils :",
+    "de": "Gerätetraining:"
+  },
+  "individuais, em dupla ou em pequenos grupos (máx. 3 pessoas). Duração: 50 minutos.": {
+    "en": "individual, duo or small groups (max. 3 people). Duration: 50 minutes.",
+    "es": "individuales, en dúo o en grupos reducidos (máx. 3 personas). Duración: 50 minutos.",
+    "fr": "en individuel, en duo ou en petit groupe (3 personnes maximum). Durée : 50 minutes.",
+    "de": "einzeln, im Duo oder in Kleingruppen (max. 3 Personen). Dauer: 50 Minuten."
+  },
+  "Aulas de matwork:": {
+    "en": "Matwork classes:",
+    "es": "Clases de matwork:",
+    "fr": "Cours de matwork :",
+    "de": "Matwork-Kurse:"
+  },
+  "pequenos grupos de máximo 3 pessoas, com utensílios como softball e magic circle.": {
+    "en": "small groups of up to 3 people, with accessories such as softball and magic circle.",
+    "es": "grupos reducidos de máximo 3 personas, con accesorios como softball y magic circle.",
+    "fr": "petits groupes de 3 personnes maximum, avec des accessoires comme le softball et le magic circle.",
+    "de": "Kleingruppen mit höchstens 3 Personen und Hilfsmitteln wie Softball und Magic Circle."
+  },
+  "As aulas de aparelhos são agendadas conforme a disponibilidade do aluno e do professor.": {
+    "en": "Equipment classes are scheduled according to student and teacher availability.",
+    "es": "Las clases con aparatos se programan según la disponibilidad del alumno y del profesor.",
+    "fr": "Les cours sur appareils sont programmés selon les disponibilités de l'élève et du professeur.",
+    "de": "Gerätestunden werden nach Verfügbarkeit der Teilnehmenden und Lehrkräfte vereinbart."
+  },
+  "As aulas de matwork acontecem às segundas e quartas-feiras às 10h (com possibilidade de abertura de mais horários).": {
+    "en": "Matwork classes take place on Mondays and Wednesdays at 10:00 (additional times may become available).",
+    "es": "Las clases de matwork son los lunes y miércoles a las 10:00 (con posibilidad de abrir más horarios).",
+    "fr": "Les cours de matwork ont lieu les lundis et mercredis à 10h (avec possibilité d'ouvrir d'autres créneaux).",
+    "de": "Matwork-Kurse finden montags und mittwochs um 10:00 Uhr statt (weitere Termine sind möglich)."
+  },
+  "Marcar a minha aula": {
+    "en": "Book my class",
+    "es": "Reservar mi clase",
+    "fr": "Réserver mon cours",
+    "de": "Meine Stunde buchen"
+  },
+  "Horários": {
+    "en": "Timetable",
+    "es": "Horarios",
+    "fr": "Horaires",
+    "de": "Zeiten"
+  },
+  "Quando podes praticar connosco": {
+    "en": "When you can practise with us",
+    "es": "Cuándo puedes practicar con nosotros",
+    "fr": "Quand pratiquer avec nous",
+    "de": "Wann Sie bei uns trainieren können"
+  },
+  "Funcionamento do estúdio": {
+    "en": "Studio opening hours",
+    "es": "Horario del estudio",
+    "fr": "Horaires du studio",
+    "de": "Studio-Öffnungszeiten"
+  },
+  "Segunda a sexta feira": {
+    "en": "Monday to Friday",
+    "es": "Lunes a viernes",
+    "fr": "Du lundi au vendredi",
+    "de": "Montag bis Freitag"
+  },
+  "08:00 às 20:00": {
+    "en": "08:00 to 20:00",
+    "es": "08:00 a 20:00",
+    "fr": "08h00 à 20h00",
+    "de": "08:00 bis 20:00 Uhr"
+  },
+  "Sábado": {
+    "en": "Saturday",
+    "es": "Sábado",
+    "fr": "Samedi",
+    "de": "Samstag"
+  },
+  "Manhã": {
+    "en": "Morning",
+    "es": "Mañana",
+    "fr": "Matin",
+    "de": "Vormittags"
+  },
+  "Feriados": {
+    "en": "Public holidays",
+    "es": "Festivos",
+    "fr": "Jours fériés",
+    "de": "Feiertage"
+  },
+  "Encerrado": {
+    "en": "Closed",
+    "es": "Cerrado",
+    "fr": "Fermé",
+    "de": "Geschlossen"
+  },
+  "Aulas de Matwork": {
+    "en": "Matwork classes",
+    "es": "Clases de Matwork",
+    "fr": "Cours de Matwork",
+    "de": "Matwork-Kurse"
+  },
+  "Segunda feira": {
+    "en": "Monday",
+    "es": "Lunes",
+    "fr": "Lundi",
+    "de": "Montag"
+  },
+  "10h": {
+    "en": "10:00",
+    "es": "10:00",
+    "fr": "10h",
+    "de": "10:00 Uhr"
+  },
+  "Quarta feira": {
+    "en": "Wednesday",
+    "es": "Miércoles",
+    "fr": "Mercredi",
+    "de": "Mittwoch"
+  },
+  "Possibilidade de abertura de mais horários mediante procura.": {
+    "en": "Additional time slots may open depending on demand.",
+    "es": "Posibilidad de abrir más horarios según la demanda.",
+    "fr": "Possibilité d'ouvrir d'autres créneaux selon la demande.",
+    "de": "Weitere Termine können je nach Nachfrage angeboten werden."
+  },
+  "Marcações obrigatórias. Número de vagas limitado por aula. Aulas individuais ou em dupla são marcadas mediante disponibilidade do aluno e do professor.": {
+    "en": "Booking required. Places are limited per class. Individual and duo classes are booked according to student and teacher availability.",
+    "es": "Reserva obligatoria. Plazas limitadas por clase. Las clases individuales o en dúo se reservan según la disponibilidad del alumno y del profesor.",
+    "fr": "Réservation obligatoire. Places limitées par cours. Les cours individuels ou en duo sont réservés selon les disponibilités de l'élève et du professeur.",
+    "de": "Buchung erforderlich. Begrenzte Plätze pro Stunde. Einzel- und Duo-Stunden werden nach Verfügbarkeit der Teilnehmenden und Lehrkräfte vereinbart."
+  },
+  "O estúdio": {
+    "en": "The studio",
+    "es": "El estudio",
+    "fr": "Le studio",
+    "de": "Das Studio"
+  },
+  "Um espaço acolhedor, pensado ao detalhe": {
+    "en": "A welcoming space, thoughtfully designed",
+    "es": "Un espacio acogedor, cuidado al detalle",
+    "fr": "Un espace accueillant, pensé dans les moindres détails",
+    "de": "Ein einladender Raum, bis ins Detail durchdacht"
+  },
+  "Chão em madeira clara, espelhos amplos, plantas e cestos em rattan com acessórios. Um estúdio com equipamento profissional: Reformer, Cadillac, Eletric Chair, Wunda Chair, Ladder Barrel, Small Barrel, Spine Corrector, Foot Corrector e Pedi Pole.": {
+    "en": "Light wooden floors, large mirrors, plants and rattan baskets with accessories. A studio with professional equipment: Reformer, Cadillac, Eletric Chair, Wunda Chair, Ladder Barrel, Small Barrel, Spine Corrector, Foot Corrector and Pedi Pole.",
+    "es": "Suelo de madera clara, grandes espejos, plantas y cestas de ratán con accesorios. Un estudio con equipamiento profesional: Reformer, Cadillac, Eletric Chair, Wunda Chair, Ladder Barrel, Small Barrel, Spine Corrector, Foot Corrector y Pedi Pole.",
+    "fr": "Parquet clair, grands miroirs, plantes et paniers en rotin avec accessoires. Un studio avec du matériel professionnel : Reformer, Cadillac, Eletric Chair, Wunda Chair, Ladder Barrel, Small Barrel, Spine Corrector, Foot Corrector et Pedi Pole.",
+    "de": "Heller Holzboden, große Spiegel, Pflanzen und Rattankörbe mit Zubehör. Ein Studio mit professionellen Geräten: Reformer, Cadillac, Eletric Chair, Wunda Chair, Ladder Barrel, Small Barrel, Spine Corrector, Foot Corrector und Pedi Pole."
+  },
+  "Fotografia anterior": {
+    "en": "Previous photo",
+    "es": "Fotografía anterior",
+    "fr": "Photo précédente",
+    "de": "Vorheriges Foto"
+  },
+  "Fotografia seguinte": {
+    "en": "Next photo",
+    "es": "Fotografía siguiente",
+    "fr": "Photo suivante",
+    "de": "Nächstes Foto"
+  },
+  "Preços e planos": {
+    "en": "Prices and plans",
+    "es": "Precios y planes",
+    "fr": "Tarifs et formules",
+    "de": "Preise und Pakete"
+  },
+  "Planos flexíveis, ao teu ritmo": {
+    "en": "Flexible plans, at your pace",
+    "es": "Planes flexibles, a tu ritmo",
+    "fr": "Des formules flexibles, à votre rythme",
+    "de": "Flexible Pakete in Ihrem Rhythmus"
+  },
+  "Escolhemos o plano contigo, de acordo com a frequência e o formato de aula que fazem sentido para a tua rotina.": {
+    "en": "We choose your plan together, based on the frequency and class format that suit your routine.",
+    "es": "Elegimos tu plan contigo, según la frecuencia y el formato de clase que se ajusten a tu rutina.",
+    "fr": "Nous choisissons votre formule ensemble, selon la fréquence et le format de cours adaptés à votre quotidien.",
+    "de": "Gemeinsam wählen wir das Paket, dessen Häufigkeit und Kursformat zu Ihrem Alltag passen."
+  },
+  "Serviço": {
+    "en": "Service",
+    "es": "Servicio",
+    "fr": "Service",
+    "de": "Angebot"
+  },
+  "Preço": {
+    "en": "Price",
+    "es": "Precio",
+    "fr": "Prix",
+    "de": "Preis"
+  },
+  "Todos os preços são por pessoa.": {
+    "en": "All prices are per person.",
+    "es": "Todos los precios son por persona.",
+    "fr": "Tous les tarifs sont par personne.",
+    "de": "Alle Preise gelten pro Person."
+  },
+  "* Ao valor da mensalidade ou pack acresce o valor do seguro de danos pessoais anual: 7,5€.": {
+    "en": "* Annual personal injury insurance is added to the monthly fee or class pack: €7.50.",
+    "es": "* Al importe de la mensualidad o pack se añade el seguro anual de daños personales: 7,5€.",
+    "fr": "* Le montant de l'assurance annuelle contre les dommages corporels s'ajoute à l'abonnement ou au pack : 7,5€.",
+    "de": "* Zum Monatsbeitrag oder Stundenpaket kommt die jährliche Versicherung für Personenschäden hinzu: 7,50€."
+  },
+  "Mensalidade": {
+    "en": "Monthly membership",
+    "es": "Mensualidad",
+    "fr": "Abonnement mensuel",
+    "de": "Monatsabo"
+  },
+  "Dia e horário fixos.": {
+    "en": "Fixed day and time.",
+    "es": "Día y horario fijos.",
+    "fr": "Jour et horaire fixes.",
+    "de": "Fester Tag und feste Uhrzeit."
+  },
+  "Desmarcação com 24h de antecedência.": {
+    "en": "Cancel at least 24 hours in advance.",
+    "es": "Cancelación con 24h de antelación.",
+    "fr": "Annulation au moins 24h à l'avance.",
+    "de": "Absage mindestens 24 Stunden vorher."
+  },
+  "Possibilidade de alterar horário mediante disponibilidade do professor.": {
+    "en": "Time changes are possible depending on teacher availability.",
+    "es": "Posibilidad de cambiar el horario según la disponibilidad del profesor.",
+    "fr": "Possibilité de changer d'horaire selon la disponibilité du professeur.",
+    "de": "Terminänderung je nach Verfügbarkeit der Lehrkraft möglich."
+  },
+  "Pack de aulas (5 ou 10 aulas)": {
+    "en": "Class pack (5 or 10 classes)",
+    "es": "Pack de clases (5 o 10 clases)",
+    "fr": "Pack de cours (5 ou 10 cours)",
+    "de": "Stundenpaket (5 oder 10 Stunden)"
+  },
+  "Sem compromisso de dia/horário fixo.": {
+    "en": "No fixed day or time commitment.",
+    "es": "Sin compromiso de día u horario fijo.",
+    "fr": "Sans engagement de jour ou d'horaire fixe.",
+    "de": "Keine Bindung an einen festen Tag oder eine feste Uhrzeit."
+  },
+  "Agendamento semanal.": {
+    "en": "Weekly scheduling.",
+    "es": "Reserva semanal.",
+    "fr": "Programmation hebdomadaire.",
+    "de": "Wöchentliche Terminvereinbarung."
+  },
+  "Cancelamento até 24h antes da aula.": {
+    "en": "Cancel at least 24 hours before class.",
+    "es": "Cancelación hasta 24h antes de la clase.",
+    "fr": "Annulation au moins 24h avant le cours.",
+    "de": "Absage bis 24 Stunden vor dem Training."
+  },
+  "Fala connosco e indicamos o plano mais adequado ao teu objetivo e disponibilidade.": {
+    "en": "Talk to us and we will suggest the best plan for your goals and availability.",
+    "es": "Habla con nosotros y te indicaremos el plan más adecuado a tus objetivos y disponibilidad.",
+    "fr": "Contactez-nous et nous vous proposerons la formule adaptée à vos objectifs et disponibilités.",
+    "de": "Sprechen Sie mit uns. Wir empfehlen Ihnen das passende Paket für Ihre Ziele und Verfügbarkeit."
+  },
+  "Pedir informações no WhatsApp": {
+    "en": "Ask for information on WhatsApp",
+    "es": "Pedir información por WhatsApp",
+    "fr": "Demander des informations sur WhatsApp",
+    "de": "Informationen per WhatsApp anfragen"
+  },
+  "Testemunhos": {
+    "en": "Testimonials",
+    "es": "Testimonios",
+    "fr": "Témoignages",
+    "de": "Erfahrungsberichte"
+  },
+  "5 estrelas por quem treina connosco": {
+    "en": "5 stars from those who train with us",
+    "es": "5 estrellas de quienes entrenan con nosotros",
+    "fr": "5 étoiles de la part de nos élèves",
+    "de": "5 Sterne von unseren Teilnehmenden"
+  },
+  "Classificação média de 5,0 nas avaliações dos nossos alunos.": {
+    "en": "An average rating of 5.0 from our students' reviews.",
+    "es": "Valoración media de 5,0 en las reseñas de nuestros alumnos.",
+    "fr": "Une note moyenne de 5,0 dans les avis de nos élèves.",
+    "de": "Durchschnittliche Bewertung von 5,0 durch unsere Teilnehmenden."
+  },
+  "Testemunho anterior": {
+    "en": "Previous testimonial",
+    "es": "Testimonio anterior",
+    "fr": "Témoignage précédent",
+    "de": "Vorheriger Erfahrungsbericht"
+  },
+  "Testemunho seguinte": {
+    "en": "Next testimonial",
+    "es": "Testimonio siguiente",
+    "fr": "Témoignage suivant",
+    "de": "Nächster Erfahrungsbericht"
+  },
+  "Perguntas frequentes": {
+    "en": "Frequently asked questions",
+    "es": "Preguntas frecuentes",
+    "fr": "Questions fréquentes",
+    "de": "Häufige Fragen"
+  },
+  "Tudo o que precisas de saber antes da primeira aula": {
+    "en": "Everything you need to know before your first class",
+    "es": "Todo lo que necesitas saber antes de tu primera clase",
+    "fr": "Tout savoir avant votre premier cours",
+    "de": "Alles Wissenswerte vor Ihrer ersten Stunde"
+  },
+  "A nossa equipa": {
+    "en": "Our team",
+    "es": "Nuestro equipo",
+    "fr": "Notre équipe",
+    "de": "Unser Team"
+  },
+  "Quem acompanha cada movimento": {
+    "en": "The people behind every movement",
+    "es": "Quienes acompañan cada movimiento",
+    "fr": "Qui accompagne chaque mouvement",
+    "de": "Wer jede Bewegung begleitet"
+  },
+  "Profissionais qualificados, com olhar atento e uma abordagem próxima, para que cada aula seja segura, eficaz e personalizada.": {
+    "en": "Qualified professionals with an attentive eye and a personal approach, making every class safe, effective and tailored to you.",
+    "es": "Profesionales cualificadas, con atención al detalle y un enfoque cercano, para que cada clase sea segura, eficaz y personalizada.",
+    "fr": "Des professionnelles qualifiées, attentives et proches de vous, pour des cours sûrs, efficaces et personnalisés.",
+    "de": "Qualifizierte Fachkräfte mit aufmerksamem Blick und persönlicher Betreuung für sichere, wirksame und individuelle Stunden."
+  },
+  "Fotografia a adicionar.": {
+    "en": "Photo to be added.",
+    "es": "Fotografía por añadir.",
+    "fr": "Photo à ajouter.",
+    "de": "Foto folgt."
+  },
+  "Bio a adicionar.": {
+    "en": "Biography to be added.",
+    "es": "Biografía por añadir.",
+    "fr": "Biographie à ajouter.",
+    "de": "Biografie folgt."
+  },
+  "Contactos": {
+    "en": "Contact",
+    "es": "Contacto",
+    "fr": "Contact",
+    "de": "Kontakt"
+  },
+  "Marca a tua aula no Core&More": {
+    "en": "Book your class at Core&More",
+    "es": "Reserva tu clase en Core&More",
+    "fr": "Réservez votre cours chez Core&More",
+    "de": "Buchen Sie Ihre Stunde bei Core&More"
+  },
+  "Estamos em Matosinhos, a poucos minutos do centro. Escreve-nos e respondemos com as próximas vagas disponíveis.": {
+    "en": "We are in Matosinhos, just a few minutes from the centre. Message us and we will reply with the next available places.",
+    "es": "Estamos en Matosinhos, a pocos minutos del centro. Escríbenos y te responderemos con las próximas plazas disponibles.",
+    "fr": "Nous sommes à Matosinhos, à quelques minutes du centre. Écrivez-nous et nous vous répondrons avec les prochaines places disponibles.",
+    "de": "Wir sind in Matosinhos, nur wenige Minuten vom Zentrum entfernt. Schreiben Sie uns und wir nennen Ihnen die nächsten freien Plätze."
+  },
+  "Morada": {
+    "en": "Address",
+    "es": "Dirección",
+    "fr": "Adresse",
+    "de": "Adresse"
+  },
+  "Telefone": {
+    "en": "Phone",
+    "es": "Teléfono",
+    "fr": "Téléphone",
+    "de": "Telefon"
+  },
+  "Falar connosco agora": {
+    "en": "Talk to us now",
+    "es": "Habla con nosotros ahora",
+    "fr": "Contactez-nous maintenant",
+    "de": "Jetzt Kontakt aufnehmen"
+  },
+  "Localização do Core&More Pilates Studio em Matosinhos": {
+    "en": "Core&More Pilates Studio location in Matosinhos",
+    "es": "Ubicación de Core&More Pilates Studio en Matosinhos",
+    "fr": "Emplacement de Core&More Pilates Studio à Matosinhos",
+    "de": "Standort von Core&More Pilates Studio in Matosinhos"
+  },
+  "Fala connosco pelo WhatsApp": {
+    "en": "Talk to us on WhatsApp",
+    "es": "Habla con nosotros por WhatsApp",
+    "fr": "Contactez-nous sur WhatsApp",
+    "de": "Kontaktieren Sie uns per WhatsApp"
+  },
+  "A forma mais rápida de marcar a tua aula ou esclarecer dúvidas. Responderemos com as próximas vagas disponíveis.": {
+    "en": "The quickest way to book your class or ask a question. We will reply with the next available places.",
+    "es": "La forma más rápida de reservar tu clase o resolver dudas. Responderemos con las próximas plazas disponibles.",
+    "fr": "Le moyen le plus rapide de réserver votre cours ou de poser une question. Nous vous répondrons avec les prochaines places disponibles.",
+    "de": "Der schnellste Weg, Ihre Stunde zu buchen oder Fragen zu stellen. Wir antworten mit den nächsten freien Plätzen."
+  },
+  "Enviar mensagem no WhatsApp": {
+    "en": "Send a WhatsApp message",
+    "es": "Enviar mensaje por WhatsApp",
+    "fr": "Envoyer un message sur WhatsApp",
+    "de": "WhatsApp-Nachricht senden"
+  },
+  "Também podes ligar para": {
+    "en": "You can also call",
+    "es": "También puedes llamar al",
+    "fr": "Vous pouvez aussi appeler le",
+    "de": "Sie können uns auch anrufen unter"
+  },
+  "ou enviar mensagem direta no Instagram. Estamos na": {
+    "en": "or send a direct message on Instagram. Find us at",
+    "es": "o enviar un mensaje directo en Instagram. Estamos en",
+    "fr": "ou envoyer un message privé sur Instagram. Retrouvez-nous à",
+    "de": "oder eine Direktnachricht auf Instagram senden. Unsere Adresse:"
+  },
+  "Início": {
+    "en": "Home",
+    "es": "Inicio",
+    "fr": "Accueil",
+    "de": "Start"
+  },
+  "Sobre Nós": {
+    "en": "About us",
+    "es": "Sobre nosotros",
+    "fr": "À propos",
+    "de": "Über uns"
+  },
+  "Aulas": {
+    "en": "Classes",
+    "es": "Clases",
+    "fr": "Cours",
+    "de": "Kurse"
+  },
+  "Estúdio": {
+    "en": "Studio",
+    "es": "Estudio",
+    "fr": "Studio",
+    "de": "Studio"
+  },
+  "Equipa": {
+    "en": "Team",
+    "es": "Equipo",
+    "fr": "Équipe",
+    "de": "Team"
+  },
+  "Core&More Pilates Studio, voltar ao início": {
+    "en": "Core&More Pilates Studio, back to top",
+    "es": "Core&More Pilates Studio, volver al inicio",
+    "fr": "Core&More Pilates Studio, retour à l'accueil",
+    "de": "Core&More Pilates Studio, zurück zum Anfang"
+  },
+  "Marcar Aula": {
+    "en": "Book a class",
+    "es": "Reservar clase",
+    "fr": "Réserver un cours",
+    "de": "Stunde buchen"
+  },
+  "Falar connosco no WhatsApp": {
+    "en": "Contact us on WhatsApp",
+    "es": "Contactar por WhatsApp",
+    "fr": "Nous contacter sur WhatsApp",
+    "de": "Kontakt per WhatsApp"
+  },
+  "Studio de Pilates clássico e clínico em Matosinhos. Aulas individuais, em dupla e em pequenos grupos.": {
+    "en": "Classical and clinical Pilates studio in Matosinhos. Individual, duo and small-group classes.",
+    "es": "Estudio de Pilates clásico y clínico en Matosinhos. Clases individuales, en dúo y en grupos reducidos.",
+    "fr": "Studio de Pilates classique et clinique à Matosinhos. Cours individuels, en duo et en petit groupe.",
+    "de": "Studio für klassisches und klinisches Pilates in Matosinhos. Einzel-, Duo- und Kleingruppenstunden."
+  },
+  "Horário": {
+    "en": "Opening hours",
+    "es": "Horario",
+    "fr": "Horaires",
+    "de": "Öffnungszeiten"
+  },
+  "Segunda a sexta feira: 08:00 às 20:00": {
+    "en": "Monday to Friday: 08:00 to 20:00",
+    "es": "Lunes a viernes: 08:00 a 20:00",
+    "fr": "Du lundi au vendredi : 08h00 à 20h00",
+    "de": "Montag bis Freitag: 08:00 bis 20:00 Uhr"
+  },
+  "Sábado: manhã": {
+    "en": "Saturday: morning",
+    "es": "Sábado: mañana",
+    "fr": "Samedi : matin",
+    "de": "Samstag: vormittags"
+  },
+  "Domingo: encerrado": {
+    "en": "Sunday: closed",
+    "es": "Domingo: cerrado",
+    "fr": "Dimanche : fermé",
+    "de": "Sonntag: geschlossen"
+  },
+  "Marcações obrigatórias. Número de vagas limitado por aula.": {
+    "en": "Booking required. Places are limited per class.",
+    "es": "Reserva obligatoria. Plazas limitadas por clase.",
+    "fr": "Réservation obligatoire. Places limitées par cours.",
+    "de": "Buchung erforderlich. Begrenzte Plätze pro Stunde."
+  },
+  "Core&More Pilates Studio. Todos os direitos reservados.": {
+    "en": "Core&More Pilates Studio. All rights reserved.",
+    "es": "Core&More Pilates Studio. Todos los derechos reservados.",
+    "fr": "Core&More Pilates Studio. Tous droits réservés.",
+    "de": "Core&More Pilates Studio. Alle Rechte vorbehalten."
+  },
+  "Pilates clássico: equipamentos e matwork": {
+    "en": "Classical Pilates: equipment and matwork",
+    "es": "Pilates clásico: aparatos y matwork",
+    "fr": "Pilates classique : appareils et matwork",
+    "de": "Klassisches Pilates: Geräte und Matwork"
+  },
+  "Turmas reduzidas e acompanhamento individualizado": {
+    "en": "Small classes and individual guidance",
+    "es": "Grupos reducidos y acompañamiento individualizado",
+    "fr": "Petits groupes et accompagnement individuel",
+    "de": "Kleine Gruppen und individuelle Betreuung"
+  },
+  "Equipamento profissional completo": {
+    "en": "Fully equipped with professional apparatus",
+    "es": "Equipamiento profesional completo",
+    "fr": "Équipement professionnel complet",
+    "de": "Vollständige professionelle Ausstattung"
+  },
+  "Abrir menu": {
+    "en": "Open menu",
+    "es": "Abrir menú",
+    "fr": "Ouvrir le menu",
+    "de": "Menü öffnen"
+  },
+  "Fechar menu": {
+    "en": "Close menu",
+    "es": "Cerrar menú",
+    "fr": "Fermer le menu",
+    "de": "Menü schließen"
+  },
+  "Alterar idioma": {
+    "en": "Change language",
+    "es": "Cambiar idioma",
+    "fr": "Changer de langue",
+    "de": "Sprache ändern"
+  },
+  "Ver fotografia": {
+    "en": "View photo",
+    "es": "Ver fotografía",
+    "fr": "Voir la photo",
+    "de": "Foto ansehen"
+  },
+  "Ver testemunho": {
+    "en": "View testimonial",
+    "es": "Ver testimonio",
+    "fr": "Voir le témoignage",
+    "de": "Erfahrungsbericht ansehen"
+  },
+  "Fotografia de": {
+    "en": "Photo of",
+    "es": "Fotografía de",
+    "fr": "Photo de",
+    "de": "Foto von"
+  }
+}
