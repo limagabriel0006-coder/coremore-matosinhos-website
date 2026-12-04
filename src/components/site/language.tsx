@@ -10,11 +10,11 @@ import {
 import translations from "./translations.json";
 
 export const LANGUAGES = [
-  { code: "pt", name: "Português", flag: "🇵🇹", locale: "pt-PT" },
-  { code: "en", name: "English", flag: "🇬🇧", locale: "en" },
-  { code: "es", name: "Español", flag: "🇪🇸", locale: "es" },
-  { code: "fr", name: "Français", flag: "🇫🇷", locale: "fr" },
-  { code: "de", name: "Deutsch", flag: "🇩🇪", locale: "de" },
+  { code: "pt", name: "Português", locale: "pt-PT" },
+  { code: "en", name: "English", locale: "en" },
+  { code: "es", name: "Español", locale: "es" },
+  { code: "fr", name: "Français", locale: "fr" },
+  { code: "de", name: "Deutsch", locale: "de" },
 ] as const;
 
 type Language = (typeof LANGUAGES)[number]["code"];
@@ -78,9 +78,7 @@ export function LanguageSelector() {
           aria-label={`${t("Alterar idioma")}: ${selected.name}`}
           title={t("Alterar idioma")}
         >
-          <span aria-hidden="true" className="text-3xl leading-none">
-            {selected.flag}
-          </span>
+          <Flag code={selected.code} className="h-[18px] w-[27px]" />
         </Button>
       </DropdownMenuTrigger>
       <DropdownMenuContent align="end" className="min-w-44">
@@ -92,14 +90,64 @@ export function LanguageSelector() {
         >
           {LANGUAGES.map((item) => (
             <DropdownMenuRadioItem key={item.code} value={item.code} className="gap-3 py-3">
-              <span aria-hidden="true" className="text-xl leading-none">
-                {item.flag}
-              </span>
+              <Flag code={item.code} className="h-4 w-6" />
               <span lang={item.locale}>{item.name}</span>
             </DropdownMenuRadioItem>
           ))}
         </DropdownMenuRadioGroup>
       </DropdownMenuContent>
     </DropdownMenu>
+  );
+}
+
+function Flag({ code, className }: { code: Language; className?: string }) {
+  const art: Record<Language, ReactNode> = {
+    pt: (
+      <>
+        <rect width="60" height="40" fill="#da291c" />
+        <rect width="24" height="40" fill="#046a38" />
+        <circle cx="24" cy="20" r="7" fill="#ffe900" />
+        <path d="M20 15h8v7a4 4 0 0 1-8 0z" fill="#da291c" stroke="#fff" strokeWidth="1" />
+      </>
+    ),
+    en: (
+      <>
+        <rect width="60" height="40" fill="#012169" />
+        <path d="M0 0L60 40M60 0L0 40" stroke="#fff" strokeWidth="8" />
+        <path d="M0 0L60 40M60 0L0 40" stroke="#c8102e" strokeWidth="3" />
+        <path d="M30 0v40M0 20h60" stroke="#fff" strokeWidth="12" />
+        <path d="M30 0v40M0 20h60" stroke="#c8102e" strokeWidth="7" />
+      </>
+    ),
+    es: (
+      <>
+        <rect width="60" height="40" fill="#aa151b" />
+        <rect y="10" width="60" height="20" fill="#f1bf00" />
+      </>
+    ),
+    fr: (
+      <>
+        <rect width="60" height="40" fill="#fff" />
+        <rect width="20" height="40" fill="#002654" />
+        <rect x="40" width="20" height="40" fill="#ce1126" />
+      </>
+    ),
+    de: (
+      <>
+        <rect width="60" height="40" fill="#000" />
+        <rect y="13.33" width="60" height="13.34" fill="#dd0000" />
+        <rect y="26.67" width="60" height="13.33" fill="#ffce00" />
+      </>
+    ),
+  };
+  return (
+    <svg
+      viewBox="0 0 60 40"
+      aria-hidden="true"
+      preserveAspectRatio="none"
+      className={`shrink-0 overflow-hidden rounded-[3px] ring-1 ring-black/10 ${className ?? ""}`}
+    >
+      {art[code]}
+    </svg>
   );
 }
