@@ -55,9 +55,10 @@ import {
   WHATSAPP_URL,
 } from "@/components/site/primitives";
 
-const TITLE = "Core&More Pilates Studio | Pilates em Matosinhos";
+const SITE_URL = "https://www.coremorepilates.app/";
+const TITLE = "Pilates Clássico e Reformer em Matosinhos | Core&More";
 const DESCRIPTION =
-  "Studio de Pilates clássico e Reformer em Matosinhos. Aulas individuais, em dupla e em pequenos grupos, com acompanhamento personalizado.";
+  "Pilates clássico, clínico e Reformer em Matosinhos. Aulas individuais, em dupla e pequenos grupos com acompanhamento personalizado. Marca a tua aula experimental.";
 
 export const Route = createFileRoute("/")({
   staticData: { sitemap: true },
@@ -65,23 +66,24 @@ export const Route = createFileRoute("/")({
     meta: [
       { title: TITLE },
       { name: "description", content: DESCRIPTION },
-      {
-        name: "keywords",
-        content:
-          "Pilates Matosinhos, Pilates Reformer Porto, estúdio de Pilates Matosinhos, Pilates clássico, matwork",
-      },
       { property: "og:title", content: TITLE },
       { property: "og:description", content: DESCRIPTION },
+      { property: "og:url", content: SITE_URL },
       { property: "og:type", content: "website" },
       { property: "og:locale", content: "pt_PT" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: TITLE },
+      { name: "twitter:description", content: DESCRIPTION },
     ],
+    links: [{ rel: "canonical", href: SITE_URL }],
     scripts: [
       {
         type: "application/ld+json",
         children: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "HealthAndBeautyBusiness",
+          "@id": `${SITE_URL}#studio`,
+          url: SITE_URL,
           name: "Core&More Pilates Studio",
           description: DESCRIPTION,
           address: {
@@ -93,6 +95,20 @@ export const Route = createFileRoute("/")({
           },
           telephone: "+351914409173",
           sameAs: [INSTAGRAM_URL],
+          areaServed: { "@type": "City", name: "Matosinhos" },
+          hasOfferCatalog: {
+            "@type": "OfferCatalog",
+            name: "Aulas de Pilates",
+            itemListElement: CLASSES.map((item) => ({
+              "@type": "Offer",
+              itemOffered: {
+                "@type": "Service",
+                name: item.name,
+                description: item.text,
+                provider: { "@id": `${SITE_URL}#studio` },
+              },
+            })),
+          },
           openingHoursSpecification: [
             {
               "@type": "OpeningHoursSpecification",
@@ -101,11 +117,6 @@ export const Route = createFileRoute("/")({
               closes: "20:00",
             },
           ],
-          aggregateRating: {
-            "@type": "AggregateRating",
-            ratingValue: "5",
-            reviewCount: "5",
-          },
         }),
       },
     ],
