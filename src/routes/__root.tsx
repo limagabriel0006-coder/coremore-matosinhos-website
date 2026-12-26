@@ -73,6 +73,7 @@ function ErrorComponent({ error, reset }: { error: unknown; reset: () => void })
 }
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
+  staticData: { sitemap: false },
   head: () => ({
     meta: [
       { charSet: "utf-8" },
@@ -84,6 +85,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "Studio de Pilates clássico e Reformer em Matosinhos, com aulas individuais, em dupla e em pequenos grupos.",
       },
       { name: "author", content: "Core&More Pilates Studio" },
+      { name: "google-site-verification", content: "tmQgAk1TFR9tEIcT-MtQ42wRZ7YrSPHqzsTPkO9-8bA" },
       { property: "og:site_name", content: "Core&More Pilates Studio" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

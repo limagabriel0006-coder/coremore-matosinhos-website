@@ -11,3 +11,4 @@
 
 - Keep website translations in the site language dictionary and use the shared language context for visible text and accessible labels, so every section changes together without altering prices or contact links.
 - Store the selected website language only as a browser preference, and initialise in Portuguese before reading it after hydration to keep server and browser rendering consistent.
+- Derive sitemap URLs from the router using src/lib/sitemap.ts and explicit staticData.sitemap decisions, so new routes cannot silently enter the public index.
