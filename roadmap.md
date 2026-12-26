@@ -6,5 +6,5 @@
 # Verificação Google
 - [x] Ligar a conta Google Search Console.
 - [x] Preparar o ficheiro de verificação, a etiqueta Google e o mapa do site.
-- [ ] Publicar e confirmar a verificação no Google.
-- [ ] Submeter o mapa do site à propriedade verificada.
+- [x] Publicar e confirmar a verificação no Google.
+- [x] Submeter o mapa do site à propriedade verificada.
